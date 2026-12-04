@@ -21,6 +21,7 @@ interface AboutClientProps {
 
 // Internal link mapping for bio text - Polish URLs
 const linkPatterns: Record<string, string> = {
+  INDIGIT: 'https://indigit.pt/',
   'strony internetowe': '/pl/uslugi/tworzenie-stron',
   'sklepy online': '/pl/uslugi/sklepy-internetowe',
   'sklepy internetowe': '/pl/uslugi/sklepy-internetowe',
