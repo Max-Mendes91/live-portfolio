@@ -452,13 +452,11 @@
       {
         "id": "flowmate",
         "title": "FlowMate: Platforma AI do Zarządzania Emailami",
-        "shortDescription": "SaaS zaprojektowany i napisany przeze mnie od zera, by nauczyć się architektury produkcyjnej. Strona startowa działa; sam produkt jest wstrzymany.",
-        "description": "SaaS, który zbudowałem samodzielnie od początku do końca, by nauczyć się architektury produkcyjnej: bezpieczna autoryzacja, przetwarzanie asynchroniczne i integracje AI (Gmail, Outlook, Slack, Telegram). Produkt jest obecnie wstrzymany; strona startowa działa jako demo.",
-        "metric": "300+ godzin pracy · 6 miesięcy solo · Wstrzymany (strona działa)",
+        "shortDescription": "SaaS zaprojektowany i napisany przeze mnie od zera, by nauczyć się architektury produkcyjnej. Produkt jest wstrzymany.",
+        "description": "SaaS, który zbudowałem samodzielnie od początku do końca, by nauczyć się architektury produkcyjnej: bezpieczna autoryzacja, przetwarzanie asynchroniczne i integracje AI (Gmail, Outlook, Slack, Telegram). Produkt jest obecnie wstrzymany.",
+        "metric": "300+ godzin pracy · 6 miesięcy solo · Wstrzymany",
         "href": "/pl/projekty",
-        "externalUrl": "https://www.flowmate.click/",
         "cta": "Zobacz Projekt",
-        "externalCta": "Zobacz Stronę",
         "status": "Wstrzymany",
         "tags": [
           "SaaS",
@@ -2191,9 +2189,7 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "liveUrl": "https://www.flowmate.click/",
-          "liveUrlCta": "Zobacz Stronę Startową",
-          "notice": "Osobisty projekt edukacyjny. Produkt jest wstrzymany; strona startowa nadal działa jako demo.",
+          "notice": "Osobisty projekt edukacyjny. Produkt jest wstrzymany.",
           "tags": [
             "SaaS",
             "Integracja AI",

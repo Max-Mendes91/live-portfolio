@@ -445,13 +445,11 @@
       {
         "id": "flowmate",
         "title": "FlowMate: AI Email Management Platform",
-        "shortDescription": "A SaaS I designed and coded solo, end to end, to learn production architecture. Landing page is live; the product is paused.",
-        "description": "A SaaS I built solo, end to end, to learn production architecture: secure authentication, async processing, and AI integrations across Gmail, Outlook, Slack and Telegram. The product is now paused; the landing page stays live as a demo.",
-        "metric": "300+ dev hours · 6 months solo · Paused (landing page live)",
+        "shortDescription": "A SaaS I designed and coded solo, end to end, to learn production architecture. The product is paused.",
+        "description": "A SaaS I built solo, end to end, to learn production architecture: secure authentication, async processing, and AI integrations across Gmail, Outlook, Slack and Telegram. The product is now paused.",
+        "metric": "300+ dev hours · 6 months solo · Paused",
         "href": "/en/projects",
-        "externalUrl": "https://www.flowmate.click/",
         "cta": "View Project",
-        "externalCta": "View Landing Page",
         "status": "Paused",
         "tags": [
           "SaaS",
@@ -2227,9 +2225,7 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "liveUrl": "https://www.flowmate.click/",
-          "liveUrlCta": "View Landing Page",
-          "notice": "Personal learning project. The product is paused; the landing page remains live as a demo.",
+          "notice": "Personal learning project. The product is paused.",
           "tags": [
             "SaaS",
             "AI Integration",
