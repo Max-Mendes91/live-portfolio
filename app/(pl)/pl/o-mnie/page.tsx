@@ -64,7 +64,7 @@ function generatePersonSchema(href: string) {
     description:
       'Programista frontend z Częstochowy specjalizujący się w React, Next.js i TypeScript',
     url: getFullUrl(href),
-    image: getFullUrl('/images/aboutme.webp'),
+    image: getFullUrl('/images/max-mendes-portrait.webp'),
     email: SITE_CONFIG.owner.email,
     telephone: SITE_CONFIG.owner.phone,
     address: {

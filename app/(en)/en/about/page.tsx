@@ -64,7 +64,7 @@ function generatePersonSchema(href: string) {
     description:
       'Frontend developer based in Poland specializing in React, Next.js, and TypeScript',
     url: getFullUrl(href),
-    image: getFullUrl('/images/aboutme.webp'),
+    image: getFullUrl('/images/max-mendes-portrait.webp'),
     email: SITE_CONFIG.owner.email,
     telephone: SITE_CONFIG.owner.phone,
     address: {

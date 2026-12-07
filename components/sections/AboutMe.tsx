@@ -177,7 +177,7 @@ const AboutMe: React.FC<AboutMeProps> = ({ dictionary, isIntro = false }) => {
                 className="group relative aspect-[4/5] xl:aspect-square overflow-hidden rounded-2xl sm:rounded-3xl"
               >
                 <Image
-                  src="/images/aboutme.webp"
+                  src="/images/max-mendes-portrait.webp"
                   alt="Max Mendes - Frontend Developer based in Poland, specializing in React and Next.js development"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1023px) 90vw, 45vw"
@@ -193,7 +193,7 @@ const AboutMe: React.FC<AboutMeProps> = ({ dictionary, isIntro = false }) => {
             ) : (
               <div className="group relative aspect-[4/5] xl:aspect-square overflow-hidden rounded-2xl sm:rounded-3xl">
                 <Image
-                  src="/images/aboutme.webp"
+                  src="/images/max-mendes-portrait.webp"
                   alt="Max Mendes - Frontend Developer based in Poland, specializing in React and Next.js development"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1023px) 90vw, 45vw"
