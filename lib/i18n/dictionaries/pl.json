@@ -452,9 +452,9 @@
       {
         "id": "flowmate",
         "title": "FlowMate: Platforma AI do Zarządzania Emailami",
-        "shortDescription": "Mój pierwszy samodzielny projekt z AI do porządkowania wiadomości. Wypróbuj demo z fikcyjnymi wiadomościami.",
-        "description": "Mój pierwszy samodzielny projekt z AI. Zbudowałem wspólną skrzynkę dla poczty, Slacka i Telegrama z podsumowaniami i szkicami odpowiedzi. Publiczne demo korzysta z przykładowych wiadomości i nie łączy się z prawdziwymi kontami.",
-        "metric": "300+ godzin pracy · 6 miesięcy solo · Interaktywne demo",
+        "shortDescription": "Mój pierwszy samodzielny projekt z AI do porządkowania wiadomości. Zobacz krótką prezentację oryginalnej aplikacji.",
+        "description": "Mój pierwszy samodzielny projekt z AI. Zbudowałem wspólną skrzynkę dla poczty, Slacka i Telegrama z podsumowaniami i szkicami odpowiedzi. Publiczna prezentacja pokazuje oryginalną aplikację bez łączenia kont.",
+        "metric": "300+ godzin pracy · 6 miesięcy solo · Prezentacja aplikacji",
         "href": "/pl/projekty/flowmate",
         "cta": "Zobacz realizację",
         "status": "Demo dostępne",
@@ -2189,7 +2189,7 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "notice": "Wypróbuj interaktywną prezentację z fikcyjnymi wiadomościami. Nie wymaga logowania, dostępu do skrzynki ani wysyłania zapytań do modelu AI.",
+          "notice": "Zobacz oryginalną aplikację w działaniu. Nagranie nie wymaga logowania ani dostępu do skrzynki.",
           "liveUrl": "https://flowmate.maxmendes.dev/",
           "liveUrlCta": "Zobacz stronę",
           "tags": [

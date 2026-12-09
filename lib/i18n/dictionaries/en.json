@@ -445,9 +445,9 @@
       {
         "id": "flowmate",
         "title": "FlowMate: AI Email Management Platform",
-        "shortDescription": "My first solo AI project, built to turn a crowded inbox into clear next steps. Try it with fictional messages.",
-        "description": "My first solo AI project. I built a unified inbox for email, Slack, and Telegram, with AI summaries and draft replies. The public demo uses sample messages and doesn’t connect to real accounts.",
-        "metric": "300+ dev hours · 6 months solo · Interactive demo",
+        "shortDescription": "My first solo AI project, built to turn a crowded inbox into clear next steps. See the original app in a short walkthrough.",
+        "description": "My first solo AI project. I built a unified inbox for email, Slack, and Telegram, with AI summaries and draft replies. The public walkthrough shows the original app without connecting to any accounts.",
+        "metric": "300+ dev hours · 6 months solo · Product walkthrough",
         "href": "/en/projects/flowmate",
         "cta": "Read case study",
         "status": "Demo available",
@@ -2226,7 +2226,7 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "notice": "Try the interactive showcase with fictional messages. No sign-in, mailbox access, or live AI requests are required.",
+          "notice": "Watch the original app in action. The video doesn’t require sign-in or mailbox access.",
           "liveUrl": "https://flowmate.maxmendes.dev/",
           "liveUrlCta": "View showcase",
           "tags": [
