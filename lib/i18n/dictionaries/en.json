@@ -452,9 +452,7 @@
         "cta": "Read case study",
         "status": "Demo available",
         "externalUrl": "https://flowmate.maxmendes.dev/",
-        "externalCta": "View showcase",
-        "secondaryUrl": "https://flowmate.maxmendes.dev/demo/",
-        "secondaryCta": "Try the demo",
+        "externalCta": "Visit website",
         "tags": [
           "SaaS",
           "AI",

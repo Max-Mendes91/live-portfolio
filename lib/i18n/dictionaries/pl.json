@@ -459,9 +459,7 @@
         "cta": "Zobacz realizację",
         "status": "Demo dostępne",
         "externalUrl": "https://flowmate.maxmendes.dev/",
-        "externalCta": "Zobacz stronę",
-        "secondaryUrl": "https://flowmate.maxmendes.dev/demo/",
-        "secondaryCta": "Wypróbuj demo",
+        "externalCta": "Odwiedź stronę",
         "tags": [
           "SaaS",
           "AI",
