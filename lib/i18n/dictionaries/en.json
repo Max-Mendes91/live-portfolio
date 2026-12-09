@@ -445,12 +445,16 @@
       {
         "id": "flowmate",
         "title": "FlowMate: AI Email Management Platform",
-        "shortDescription": "A SaaS I designed and coded solo, end to end, to learn production architecture. The product is paused.",
-        "description": "A SaaS I built solo, end to end, to learn production architecture: secure authentication, async processing, and AI integrations across Gmail, Outlook, Slack and Telegram. The product is now paused.",
-        "metric": "300+ dev hours · 6 months solo · Paused",
-        "href": "/en/projects",
-        "cta": "View Project",
-        "status": "Paused",
+        "shortDescription": "My first solo AI project, built to turn a crowded inbox into clear next steps. Try it with fictional messages.",
+        "description": "My first solo AI project. I built a unified inbox for email, Slack, and Telegram, with AI summaries and draft replies. The public demo uses sample messages and doesn’t connect to real accounts.",
+        "metric": "300+ dev hours · 6 months solo · Interactive demo",
+        "href": "/en/projects/flowmate",
+        "cta": "Read case study",
+        "status": "Demo available",
+        "externalUrl": "https://flowmate.maxmendes.dev/",
+        "externalCta": "View showcase",
+        "secondaryUrl": "https://flowmate.maxmendes.dev/demo/",
+        "secondaryCta": "Try the demo",
         "tags": [
           "SaaS",
           "AI",
@@ -637,7 +641,7 @@
     "bio": [
       "I’m Max, a frontend developer based in Częstochowa, Poland. I build web apps with React, Next.js, and TypeScript. Lately, I’ve been spending more time on a question that comes up whenever I use AI: how do you turn something that works in a chat into a workflow you’d actually trust to use again?",
       "One example is an outreach workflow I designed. Instead of asking one agent to do everything, I split the work into research, validation, and drafting. I gave each agent a clear job, its own instructions, and limits on what it could access. I wanted the workflow to check whether a lead was worth pursuing before writing a message, and to leave the decision to send it with a person. I’m also building and experimenting with agent workflows alongside other developers on personal projects.",
-      "Not everything I build needs AI. I built Fennaro, a dog playmate matching app, solo from the matching logic to the interface. The matches use rules I can explain and test. FlowMate, my now-paused email management project, was where I got hands-on with AI integration alongside authentication and background processing. Those two projects taught me to start with what the product needs, not with a decision to use AI.",
+      "Not everything I build needs AI. I built Fennaro, a dog playmate matching app, solo from the matching logic to the interface. The matches use rules I can explain and test. FlowMate was my first solo AI project. I worked on AI-assisted inbox triage, sign-in, and background processing. The public demo shows that workflow using sample messages. Those two projects taught me to start with what the product needs, not with a decision to use AI.",
       "I recently joined the team at INDIGIT, a Portuguese web studio. I’m looking forward to building with the team. I’m especially interested in work that lets me build the interface, understand what happens behind it, and test whether an AI feature actually makes the product easier to use."
     ],
     "skills": {
@@ -2224,7 +2228,9 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "notice": "Personal learning project. The product is paused.",
+          "notice": "Try the interactive showcase with fictional messages. No sign-in, mailbox access, or live AI requests are required.",
+          "liveUrl": "https://flowmate.maxmendes.dev/",
+          "liveUrlCta": "View showcase",
           "tags": [
             "SaaS",
             "AI Integration",

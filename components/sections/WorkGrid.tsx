@@ -251,6 +251,16 @@ const WorkGrid: React.FC<WorkGridProps> = ({ dictionary }) => {
                     {project.shortDescription}
                   </p>
 
+                  {project.id === 'flowmate' && project.externalUrl && project.secondaryUrl && (
+                    <div className="flex flex-wrap gap-x-3 gap-y-1 pt-3">
+                      <a href={project.externalUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-text-secondary hover:text-text-primary">
+                        {project.externalCta}
+                      </a>
+                      <a href={project.secondaryUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-text-secondary hover:text-text-primary">
+                        {project.secondaryCta}
+                      </a>
+                    </div>
+                  )}
                   {/* View Project Link */}
                   {project.href && project.href !== '#' && (
                     <Link

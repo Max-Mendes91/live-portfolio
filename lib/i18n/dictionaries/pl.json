@@ -452,12 +452,16 @@
       {
         "id": "flowmate",
         "title": "FlowMate: Platforma AI do Zarządzania Emailami",
-        "shortDescription": "SaaS zaprojektowany i napisany przeze mnie od zera, by nauczyć się architektury produkcyjnej. Produkt jest wstrzymany.",
-        "description": "SaaS, który zbudowałem samodzielnie od początku do końca, by nauczyć się architektury produkcyjnej: bezpieczna autoryzacja, przetwarzanie asynchroniczne i integracje AI (Gmail, Outlook, Slack, Telegram). Produkt jest obecnie wstrzymany.",
-        "metric": "300+ godzin pracy · 6 miesięcy solo · Wstrzymany",
-        "href": "/pl/projekty",
-        "cta": "Zobacz Projekt",
-        "status": "Wstrzymany",
+        "shortDescription": "Mój pierwszy samodzielny projekt z AI do porządkowania wiadomości. Wypróbuj demo z fikcyjnymi wiadomościami.",
+        "description": "Mój pierwszy samodzielny projekt z AI. Zbudowałem wspólną skrzynkę dla poczty, Slacka i Telegrama z podsumowaniami i szkicami odpowiedzi. Publiczne demo korzysta z przykładowych wiadomości i nie łączy się z prawdziwymi kontami.",
+        "metric": "300+ godzin pracy · 6 miesięcy solo · Interaktywne demo",
+        "href": "/pl/projekty/flowmate",
+        "cta": "Zobacz realizację",
+        "status": "Demo dostępne",
+        "externalUrl": "https://flowmate.maxmendes.dev/",
+        "externalCta": "Zobacz stronę",
+        "secondaryUrl": "https://flowmate.maxmendes.dev/demo/",
+        "secondaryCta": "Wypróbuj demo",
         "tags": [
           "SaaS",
           "AI",
@@ -643,7 +647,7 @@
     "bio": [
       "Jestem Max, programista frontendowy z Częstochowy. Tworzę aplikacje webowe w React, Next.js i TypeScript. Ostatnio coraz częściej zastanawiam się nad jednym: jak zamienić coś, co zadziałało raz w czacie z AI, w proces, któremu można zaufać i którego da się używać na co dzień?",
       "Jednym z przykładów jest proces, który zaprojektowałem do wyszukiwania potencjalnych klientów i przygotowywania wiadomości. Zamiast zlecać wszystko jednemu agentowi, podzieliłem pracę na wyszukiwanie, weryfikację i pisanie szkiców. Każdy agent dostał konkretne zadanie, własne instrukcje i ograniczony dostęp do danych. Zależało mi, żeby najpierw sprawdzić, czy warto nawiązać kontakt, a dopiero później przygotować wiadomość. Decyzję o jej wysłaniu zostawiłem człowiekowi. Rozwijam też podobne procesy w prywatnych projektach, nad którymi pracuję z innymi programistami.",
-      "Nie każdy projekt potrzebuje AI. Fennaro, aplikację do dobierania psom towarzyszy do zabawy, zbudowałem samodzielnie, od logiki dopasowań po interfejs. Dopasowania opierają się na regułach, które mogę wyjaśnić i przetestować. Z kolei przy FlowMate, obecnie wstrzymanym projekcie do zarządzania pocztą, pracowałem nad integracją AI, logowaniem i przetwarzaniem zadań w tle. Te dwa projekty nauczyły mnie zaczynać od potrzeb produktu, a nie od założenia, że koniecznie trzeba użyć AI.",
+      "Nie każdy projekt potrzebuje AI. Fennaro, aplikację do dobierania psom towarzyszy do zabawy, zbudowałem samodzielnie, od logiki dopasowań po interfejs. Dopasowania opierają się na regułach, które mogę wyjaśnić i przetestować. FlowMate to mój pierwszy samodzielny projekt z AI. Zbudowałem funkcje porządkowania wiadomości, logowania i przetwarzania zadań w tle. Demo pokazuje ten sposób pracy na przykładowych wiadomościach. Te dwa projekty nauczyły mnie zaczynać od potrzeb produktu, a nie od założenia, że koniecznie trzeba użyć AI.",
       "Niedawno dołączyłem do zespołu portugalskiego studia INDIGIT. Cieszę się na wspólną pracę. Najbardziej interesują mnie projekty, w których mogę zbudować interfejs, zrozumieć, co dzieje się pod spodem, i sprawdzić, czy dana funkcja AI rzeczywiście ułatwia korzystanie z produktu."
     ],
     "skills": {
@@ -2187,7 +2191,9 @@
             }
           ],
           "image": "/projects/flowmate-landing.webp",
-          "notice": "Osobisty projekt edukacyjny. Produkt jest wstrzymany.",
+          "notice": "Wypróbuj interaktywną prezentację z fikcyjnymi wiadomościami. Nie wymaga logowania, dostępu do skrzynki ani wysyłania zapytań do modelu AI.",
+          "liveUrl": "https://flowmate.maxmendes.dev/",
+          "liveUrlCta": "Zobacz stronę",
           "tags": [
             "SaaS",
             "Integracja AI",
