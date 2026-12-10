@@ -9,6 +9,9 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui';
 import { useScrollAnimationGroup } from '@/hooks/useScrollAnimation';
 
+// Keep the full tap target while lining up link text with single-link card footers.
+const flowMateFooterLink = 'inline-grid grid-flow-col min-h-11 content-end items-center gap-1 xl:text-[11px]';
+
 interface WorkGridProps {
   dictionary?: WorkGridDict;
 }
@@ -257,7 +260,10 @@ const WorkGrid: React.FC<WorkGridProps> = ({ dictionary }) => {
                         href={project.externalUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group/link inline-flex min-h-11 items-center gap-1 whitespace-nowrap text-xs xl:text-[11px] font-medium text-text-secondary transition-colors hover:text-text-primary"
+                        className={cn(
+                          'group/link whitespace-nowrap text-xs font-medium text-text-secondary transition-colors hover:text-text-primary',
+                          flowMateFooterLink
+                        )}
                       >
                         <span>{project.externalCta}</span>
                         <ArrowUpRight className="h-3 w-3 shrink-0 xl:h-2.5 xl:w-2.5 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
@@ -267,11 +273,11 @@ const WorkGrid: React.FC<WorkGridProps> = ({ dictionary }) => {
                       <Link
                         href={project.href}
                         className={cn(
-                          'inline-flex items-center whitespace-nowrap',
+                          'whitespace-nowrap',
                           'text-xs font-medium text-text-secondary',
                           'hover:text-text-primary transition-colors duration-200',
                           'group/link',
-                          project.id === 'flowmate' ? 'min-h-11 gap-1 xl:text-[11px]' : 'gap-1.5 pt-3'
+                          project.id === 'flowmate' ? flowMateFooterLink : 'inline-flex items-center gap-1.5 pt-3'
                         )}
                       >
                         <span>{project.cta || content.viewProject}</span>
