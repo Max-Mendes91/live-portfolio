@@ -251,28 +251,34 @@ const WorkGrid: React.FC<WorkGridProps> = ({ dictionary }) => {
                     {project.shortDescription}
                   </p>
 
-                  {project.id === 'flowmate' && project.externalUrl && (
-                    <a href={project.externalUrl} target="_blank" rel="noopener noreferrer"
-                      className="group/link inline-flex items-center gap-1.5 pt-3 text-xs font-medium text-text-secondary transition-colors hover:text-text-primary">
-                      <span>{project.externalCta}</span>
-                      <ArrowUpRight className="h-3 w-3 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
-                    </a>
-                  )}
-                  {/* View Project Link */}
-                  {project.href && project.href !== '#' && (
-                    <Link
-                      href={project.href}
-                      className={cn(
-                        'inline-flex items-center gap-1.5',
-                        'text-xs font-medium text-text-secondary',
-                        'hover:text-text-primary transition-colors duration-200',
-                        'group/link mt-auto pt-3'
-                      )}
-                    >
-                      <span>{project.cta || content.viewProject}</span>
-                      <ArrowUpRight className="w-3 h-3 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
-                    </Link>
-                  )}
+                  <div className="mt-auto flex flex-wrap items-center gap-x-3 xl:gap-x-1.5">
+                    {project.id === 'flowmate' && project.externalUrl && (
+                      <a
+                        href={project.externalUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group/link inline-flex min-h-11 items-center gap-1 whitespace-nowrap text-xs xl:text-[11px] font-medium text-text-secondary transition-colors hover:text-text-primary"
+                      >
+                        <span>{project.externalCta}</span>
+                        <ArrowUpRight className="h-3 w-3 shrink-0 xl:h-2.5 xl:w-2.5 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
+                      </a>
+                    )}
+                    {project.href && project.href !== '#' && (
+                      <Link
+                        href={project.href}
+                        className={cn(
+                          'inline-flex items-center whitespace-nowrap',
+                          'text-xs font-medium text-text-secondary',
+                          'hover:text-text-primary transition-colors duration-200',
+                          'group/link',
+                          project.id === 'flowmate' ? 'min-h-11 gap-1 xl:text-[11px]' : 'gap-1.5 pt-3'
+                        )}
+                      >
+                        <span>{project.cta || content.viewProject}</span>
+                        <ArrowUpRight className={cn("w-3 h-3 shrink-0 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform", project.id === "flowmate" && "xl:h-2.5 xl:w-2.5")} />
+                      </Link>
+                    )}
+                  </div>
                 </div>
               </article>
             ))}

@@ -32,7 +32,7 @@
     "learnMoreText": "Dowiedz się więcej o mnie",
     "learnMoreHref": "/pl/o-mnie",
     "trustBadges": [
-      "500+ godzin na produkcyjnym oprogramowaniu",
+      "Projekty online i studia przypadków",
       "Bezpośredni dostęp, szybkie decyzje",
       "Kod na własność, gotowy do skalowania"
     ]
@@ -456,7 +456,7 @@
         "description": "Mój pierwszy samodzielny projekt z AI. Zbudowałem wspólną skrzynkę dla poczty, Slacka i Telegrama z podsumowaniami i szkicami odpowiedzi. Publiczna prezentacja pokazuje oryginalną aplikację bez łączenia kont.",
         "metric": "300+ godzin pracy · 6 miesięcy solo · Prezentacja aplikacji",
         "href": "/pl/projekty/flowmate",
-        "cta": "Zobacz realizację",
+        "cta": "Opis projektu",
         "status": "Demo dostępne",
         "externalUrl": "https://flowmate.maxmendes.dev/",
         "externalCta": "Odwiedź stronę",
