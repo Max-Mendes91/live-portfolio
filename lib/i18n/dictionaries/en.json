@@ -729,10 +729,10 @@
   },
   "servicesPage": {
     "hero": {
-      "badge": "Product Mindset",
-      "title": "Every project starts with thinking",
-      "subtitle": "One person, end-to-end responsibility",
-      "description": "Custom websites, web applications and online stores coded from scratch, plus technical SEO and practical AI integration. I am one senior developer in Poland working directly with UK, US and EU clients: no agency overhead, fixed quotes within a day, and live shipped products you can inspect before you commit."
+      "badge": "Work with me",
+      "title": "Websites, web apps and AI workflows for small teams",
+      "subtitle": "Work directly with the developer who builds it",
+      "description": "I build websites, web apps and online stores, fix technical SEO problems, and test where AI can take work off your team’s plate. I work from Poland with businesses across the UK, US and EU. If you’re not sure what you need, start with the problem you want to solve."
     },
     "services": [
       {
@@ -741,15 +741,15 @@
         "icon2": "CodeXml",
         "iconCenter1": "Braces",
         "iconCenter2": "Server",
-        "badge": "Development",
-        "title": "Full-Stack Web Development",
-        "description": "Business websites should feel solid, fast, and easy to grow, not fragile or locked into shortcuts. Projects here are treated like real products, with clean structure and long-term use in mind. Everything runs on a modern stack using React, Next.js, and TypeScript, so performance and speed are built in from day one.",
+        "badge": "Websites",
+        "title": "Custom Website Development",
+        "description": "For businesses that need customers to find them, understand the offer and get in touch. I build around what those customers need to do, from reading a service page on a phone to booking or asking for a quote.",
         "features": [
-          "Custom business website or web solution",
-          "Clean, maintainable codebase",
-          "SEO-friendly structure and fast loading",
-          "Responsive layout for all screen sizes",
-          "Deployment and launch setup"
+          "A site designed around your offer",
+          "Clear, editable pages where needed",
+          "Technical SEO and performance basics",
+          "Responsive layouts and contact flows",
+          "Launch setup and handover"
         ],
         "href": "/en/services/web-development"
       },
@@ -759,15 +759,15 @@
         "icon2": "Database",
         "iconCenter1": "Globe",
         "iconCenter2": "Lock",
-        "badge": "SaaS",
+        "badge": "Web Apps",
         "title": "SaaS & Web Applications",
-        "description": "When a website isn't enough, you're usually dealing with software. User accounts, dashboards, permissions, subscriptions. These projects need clear logic and room to evolve. The goal is a system that works today and doesn't fall apart when features are added later.",
+        "description": "For work a website alone cannot do. If people need to sign in, share records, handle orders, make recurring payments or review what changed, I can build the first version around the workflow that matters most.",
         "features": [
-          "Custom web app or SaaS platform",
-          "User authentication and access control",
-          "Dashboards and application workflows",
-          "Payment handling and subscriptions",
-          "Production-ready deployment"
+          "Focused MVP or custom application",
+          "User accounts and permissions",
+          "Dashboards and everyday workflows",
+          "Payment and billing integrations",
+          "Deployment and handover"
         ],
         "href": "/en/services/saas-web-apps"
       },
@@ -779,13 +779,13 @@
         "iconCenter2": "Wallet",
         "badge": "E-commerce",
         "title": "E-Commerce Development",
-        "description": "Online stores need to be simple to use and easy to manage behind the scenes. Whether it's a Shopify-based store or a fully custom setup, the focus is on smooth checkout, clear product structure, and a store that can scale with sales.",
+        "description": "For new stores or teams outgrowing their current checkout, catalogue or stock sync. I’ll compare working within a platform such as Shopify with a custom build before recommending more code.",
         "features": [
-          "Online store setup (Shopify or custom)",
-          "Product and category structure",
-          "Checkout and payment configuration",
-          "Optimized product pages",
-          "Launch support and adjustments"
+          "Platform or custom storefront",
+          "Catalogue and product structure",
+          "Checkout and payments",
+          "Inventory and operations integrations",
+          "Launch checks and handover"
         ],
         "href": "/en/services/ecommerce-development"
       },
@@ -797,13 +797,13 @@
         "iconCenter2": "TrendingUp",
         "badge": "SEO",
         "title": "SEO & Performance Optimization",
-        "description": "Slow pages and messy structure quietly hurt results. This work is about making sites load faster, feel smoother, and make more sense to search engines. You end up with better visibility, better user experience, and fewer technical issues down the road.",
+        "description": "For sites that load slowly, lose traffic after a change, or struggle to get important pages indexed. I investigate the cause, prioritise fixes and measure what changes in traditional and AI Search where data is available.",
         "features": [
-          "Technical SEO review and fixes",
-          "Page speed and performance improvements",
-          "Image optimization and cleanup",
-          "Metadata and indexing improvements",
-          "Clear recommendations for next steps"
+          "Technical audit and priorities",
+          "Mobile speed and responsiveness",
+          "Crawl and indexing checks",
+          "Search Console reporting",
+          "Before-and-after validation"
         ],
         "href": "/en/services/seo-performance-optimization"
       },
@@ -814,22 +814,22 @@
         "iconCenter1": "MessageSquare",
         "iconCenter2": "Cpu",
         "badge": "AI",
-        "title": "AI Integration & Automation",
-        "description": "Smart features powered by AI language models. I integrate AI into your product where it actually helps: handling support questions, generating content, or automating workflows that waste your team's time.",
+        "title": "AI Agents & Workflow Automation",
+        "description": "Connect an AI agent to one repeatable job, like sorting enquiries or finding answers in your documents. Start with a supervised workflow and compare hosted and local models when data or cost makes that choice matter.",
         "features": [
-          "AI chatbots for customer support, onboarding, or internal tools",
-          "Content generation and summarization inside your app or admin panel",
-          "Automation of repetitive workflows (emails, tagging, classification)",
-          "Custom AI features designed for your specific business needs"
+          "Agents with defined tools and limits",
+          "Workflows with human checkpoints",
+          "Hosted or local model trials",
+          "Quality, time and usage checks"
         ],
         "href": "/en/services/ai-integration"
       }
     ],
     "cta": {
-      "title": "Let's talk through your project",
-      "description": "No forms, no sales layer. Just a conversation to understand your goals, constraints, and whether I'm the right person to build it. If it's a fit, we'll outline next steps clearly.",
-      "primaryButton": "Start a Conversation",
-      "secondaryButton": "Explore Projects"
+      "title": "Tell me what needs to work better",
+      "description": "Send a link if you have one and tell me what is not working or what you want to launch. I’ll help you narrow the scope and tell you whether it fits my work.",
+      "primaryButton": "Tell Me About Your Project",
+      "secondaryButton": "See My Work"
     }
   },
   "servicePages": {
@@ -842,8 +842,8 @@
         "pl": "/pl/uslugi/tworzenie-stron"
       },
       "seo": {
-        "title": "Custom Website Development | React & Next.js | Max Mendes",
-        "metaDescription": "Custom website development with React and Next.js. No WordPress, no page builders. Direct with a senior developer in Poland, serving UK, US and EU clients.",
+        "title": "Custom Website Development | Max Mendes",
+        "metaDescription": "Custom websites for small businesses, built around enquiries, bookings and clear customer journeys. Work directly with a developer based in Poland.",
         "keywords": [
           "custom website development",
           "hire a web developer",
@@ -855,11 +855,11 @@
           "nextjs website development"
         ],
         "h1": "Custom Website Development",
-        "ogTitle": "Custom Website Development | React & Next.js | Max Mendes"
+        "ogTitle": "Custom Website Development | Max Mendes"
       },
       "schema": {
         "serviceType": "Full-Stack Web Development Service",
-        "description": "Custom full-stack web applications built with React, Next.js, Node.js, and PostgreSQL. Frontend and backend development for business requirements.",
+        "description": "Custom business website design and development, including responsive pages, technical SEO setup, launch and handover.",
         "areaServed": [
           "Poland",
           "United Kingdom",
@@ -868,13 +868,13 @@
         ]
       },
       "content": {
-        "subtitle": "Business websites coded from scratch in React and Next.js. No WordPress, no page builders, no plugin bills. A fast site that loads in under a second and is ready for Google from day one.",
+        "subtitle": "Custom business websites designed around the calls, bookings or quote requests you want to get. You work directly with me from the first conversation to launch.",
         "sections": [
           {
-            "title": "How much does a custom website cost",
+            "title": "What a custom website costs",
             "paragraphs": [
-              "Straight numbers, because most agencies make you book a call to hear them. A simple business website (5-7 pages, contact form, mobile-first) is $1,500-3,000 (approx. €1,400-2,800). A standard site with more pages, a second language or booking features runs $3,000-6,000 (€2,800-5,600). Larger builds with custom functionality sit at $6,000-12,000 (€5,600-11,000). You get an exact fixed quote after one conversation, and it does not grow mid-project.",
-              "Why the price is lower than a UK or US agency quote for the same work: I am one senior developer in Poland, not an office with project managers and account layers. You talk to the person writing the code. Same stack the agencies use, without their overhead."
+              "A straightforward business website with five to seven pages, a contact form and mobile layouts is typically $1,500 to $3,000. A larger site with more pages, a second language or bookings is usually $3,000 to $6,000. More complex builds are typically $6,000 to $12,000. I confirm what’s included and quote for that scope before any design starts.",
+              "Page count is only part of the price. A site gets more involved when several people need to edit it, when old URLs need to move, or when it connects to tools you already use. I separate those costs so you can decide what genuinely belongs in the launch."
             ],
             "links": [
               {
@@ -884,17 +884,17 @@
             ]
           },
           {
-            "title": "What you get",
+            "title": "What you get at launch",
             "paragraphs": [
-              "A website designed and coded around your business: custom design matched to your brand, React and Next.js code, full responsiveness on phones and tablets, a contact form with email notifications, and analytics wired in so you can see where clients come from.",
-              "Also included, because it should never be an upsell: correct meta tags and structured data for Google, a sitemap, load time under a second, and deployment. The site is ready to rank from launch day, not \"SEO-ready for a future package\"."
+              "We build the site around the questions your customers ask before getting in touch: what you offer, where you work and what happens next. The scope can include brand-matched design, responsive pages, a contact form that reaches the right inbox and analytics to help you see how the site is being used.",
+              "I cover technical SEO basics such as descriptive page titles, an XML sitemap and structured data where it fits. Before launch I check the contact flow and key pages on a phone. Search performance also depends on the offer, content and competition, so I don’t promise a first-day ranking."
             ]
           },
           {
-            "title": "Why not WordPress or a page builder",
+            "title": "When a custom build makes sense",
             "paragraphs": [
-              "WordPress runs a huge share of business websites, and for some of them it is fine. The problems show up later: a dozen plugins to update, a premium theme with an annual fee, slow mobile loading, and break-ins through outdated plugins. You end up paying maintenance fees for a site that never changes.",
-              "A hand-coded site has no plugins, so there is nothing to update and nothing to break into. It loads faster because it ships no code it does not use. And there is no subscription: you pay once for the build, then only for the domain and hosting, typically $30-120 a year total. If your team publishes content daily and needs to edit it themselves, I wire a lightweight editor into exactly the sections that change, and nothing else."
+              "WordPress or a page builder can be a sensible choice when your team already knows the editor or needs a standard site quickly. It’s worth looking at custom when the templates keep getting in the way, the mobile layout is hard to control, or you need a few pages to work together in a specific way.",
+              "A custom site still needs care: hosting, dependencies and any editing tools you choose all have their own upkeep. I aim to keep those parts simple. If you regularly change prices or publish updates, I can give you an editor for that content without making you manage the rest of the site."
             ],
             "links": [
               {
@@ -904,17 +904,17 @@
             ]
           },
           {
-            "title": "Freelancer vs agency: what you are actually paying for",
+            "title": "What changes when you hire me directly",
             "paragraphs": [
-              "An agency quote pays for the account manager, the project manager, the office and the margin, and then for the developer who does the work. Hiring the developer directly removes every layer except the one that builds your site. That is the whole trick, and it is why the same site costs 40-60% less.",
-              "The honest trade-off: one person has one calendar. I take a limited number of projects and tell you real timelines upfront instead of overbooking. For most business websites, one senior developer end to end beats a junior team with a manager in the middle."
+              "You talk to the person making the design and code decisions. That makes it easier to trace a change back to the original goal: if customers aren’t requesting a quote, we can check the service page, the form and what lands in the inbox rather than starting with a full redesign.",
+              "One person also has one calendar. I’ll be upfront about my availability, what I need from you and whether a project needs a larger team. At handover you’ll know which accounts you own, what you can edit and where to go if something needs fixing later."
             ]
           },
           {
-            "title": "How I work and how long it takes",
+            "title": "What the work looks like",
             "paragraphs": [
-              "The process is short. First a conversation about what the site needs to do for the business: calls, bookings, quote requests. You get a fixed quote and timeline the next working day. Then design for approval, code, your revisions, launch.",
-              "A simple business site takes 1-2 weeks from design approval. Bigger or multilingual builds take 3-4 weeks. The most common delay in any web project is waiting on content and photos, so if you do not have them, I help produce them."
+              "We agree on the main thing the site needs to do, then settle the pages and costs. I show you the design before building the full site so you can point out anything confusing. Next come development, review, checks on phones and desktop, and the agreed launch.",
+              "A small site often takes one to two weeks after design approval; larger or multilingual builds often take three to four. These are planning ranges. If copy, photos or a booking integration is not ready, we agree whether to move the launch or make a smaller first version."
             ],
             "links": [
               {
@@ -928,67 +928,67 @@
         "techStack": [
           {
             "title": "Frontend",
-            "description": "React 19, Next.js 15, TypeScript, Tailwind CSS. Fast, SEO-friendly, maintainable"
+            "description": "React, Next.js, TypeScript and Tailwind CSS, selected to match the site."
           },
           {
             "title": "Backend",
-            "description": "Node.js, PostgreSQL, Prisma ORM. Scalable data handling with type safety"
+            "description": "Node.js and PostgreSQL where the site really needs server-side logic or data."
           },
           {
             "title": "Integrations",
-            "description": "Stripe payments, OAuth authentication, email services, third-party APIs"
+            "description": "Forms, analytics, booking and third-party APIs as agreed."
           },
           {
             "title": "Deployment",
-            "description": "Vercel or AWS with CDN, automated CI/CD, monitoring"
+            "description": "Hosting, release setup and straightforward ownership handover."
           },
           {
             "title": "Tools",
-            "description": "Git version control, automated testing, production-grade error tracking"
+            "description": "Version control and checks aimed at the visitor journeys that matter."
           }
         ],
         "cta": {
           "title": "Tell me what your site needs to do",
-          "subtitle": "Describe your business and what the website should achieve. You get a fixed quote and a real timeline by the next working day, no sales calls.",
-          "button": "Get a fixed quote"
+          "subtitle": "Send your current site if you have one, the audience and the action you want people to take. I’ll outline what I would build and what can wait.",
+          "button": "Discuss your website"
         },
         "faqTitle": "Custom website questions, answered",
         "faq": [
           {
             "question": "How much does a custom website cost?",
-            "answer": "From me: $1,500-3,000 for a simple business site, $3,000-6,000 standard, $6,000-12,000 for complex builds (roughly €1,400-11,000). US and UK agencies quote 2-3x that for the same scope. The price depends on page count, features and whether your content is ready. See the [full cost breakdown](/en/blog/website-cost-small-business-poland)."
+            "answer": "Simple business sites typically run $1,500 to $3,000, standard builds $3,000 to $6,000, and complex builds $6,000 to $12,000. The quote depends on pages, integrations and what content is ready. Here is the [full cost breakdown](/en/blog/website-cost-small-business-poland) if you want to see how those choices add up."
           },
           {
             "question": "How much does a website cost for a small business?",
-            "answer": "Most small businesses need the simple tier: 5-7 pages, contact form, local SEO basics. That is $1,500-3,000 with me, coded from scratch. Ongoing costs stay near $30-120 a year (domain plus hosting) because there are no plugin licenses or maintenance retainers to keep paying."
+            "answer": "For five to seven pages with a contact form and mobile layouts, plan around $1,500 to $3,000 for the build. Budget separately for domain, hosting and any ongoing services you choose. Ask about editorial work if the site needs writing as well as development."
           },
           {
             "question": "Is it cheaper to hire a freelancer or an agency for a website?",
-            "answer": "A freelancer, usually by half or more, because you are not funding project managers and office overhead. The risk people worry about is reliability, which is why I work with fixed quotes, real timelines and a public portfolio of live sites you can click through before deciding."
+            "answer": "Direct work can suit a defined site when you want to speak to the builder and make decisions quickly. An agency may fit better if you need research, branding and development in parallel. Compare the work included, ownership and post-launch support rather than the label."
           },
           {
             "question": "How long does it take to build a website?",
-            "answer": "A simple business website: 1-2 weeks from approved design. Standard builds: 3-4 weeks. What actually stretches timelines is content: text, photos, offers. I flag everything I need in week one, and help write it if it does not exist yet."
+            "answer": "A simple website often takes one to two weeks from design approval; standard builds often take three to four. Content, number of reviewers and external integrations can shift that. Once we agree on the scope I can say what is realistic."
           },
           {
             "question": "Should I choose WordPress or a custom-coded website?",
-            "answer": "For most service businesses, custom-coded wins: faster, safer, and no plugin or theme fees. WordPress makes sense when a team publishes lots of content daily and must self-edit everything. I wrote up the comparison honestly in [the HTML-first article](/en/blog/html-first-websites-winning-again), including when I would not recommend custom."
+            "answer": "Choose the editing experience and maintenance model you need. A custom build is useful when generic components are getting in the way. WordPress may work well if your team already uses it. I explain the trade-offs in [the HTML-first article](/en/blog/html-first-websites-winning-again)."
           },
           {
             "question": "How much do freelance web developers charge in Europe?",
-            "answer": "Public rate surveys ([Arc](https://arc.dev/freelance-developer-rates), [Index.dev](https://www.index.dev/blog/freelance-developer-rates)) put European freelance rates at roughly €15-90 an hour depending on country and seniority, with Polish seniors typically well below UK and German rates for equivalent skill. I quote fixed project prices instead of hourly, so you know the total before work starts and overrun risk sits with me, not you."
+            "answer": "Rates vary by location, scope and who will do the work. [Arc](https://arc.dev/freelance-developer-rates) and [Index.dev](https://www.index.dev/blog/freelance-developer-rates) are starting points, not project quotes. I price agreed deliverables, so you can compare proposals on the same brief."
           },
           {
             "question": "What is included in the cost of a custom website?",
-            "answer": "Design, code, responsive layouts, contact forms, analytics, technical SEO (meta tags, structured data, sitemap), deployment and a handover walkthrough. Not included: domain and hosting (you own both, typically $30-120 a year) and content writing, which I can add if needed. No hidden retainers."
+            "answer": "The agreed scope can include design, development, responsive layouts, contact forms, analytics, technical SEO, deployment and handover. Domain, hosting and any third-party subscriptions are separate. If you need copy or photos, we’ll decide whether to include them before pricing the build."
           },
           {
             "question": "Is a custom-coded website faster than WordPress?",
-            "answer": "Almost always, and by a lot. A hand-coded site ships only the code it uses, while a typical WordPress build drags a theme and a dozen plugins into every page load. Speed shows up in Google rankings via [Core Web Vitals](/en/services/seo-performance-optimization) and in how many visitors stay."
+            "answer": "Either can be fast or slow. Images, scripts, fonts and hosting often matter more than the name of the platform. I use [Core Web Vitals](/en/services/seo-performance-optimization) and checks on key pages to decide what to improve, not to promise a certain score."
           },
           {
             "question": "How much does web development cost in Poland?",
-            "answer": "Poland-based development runs far below UK, German or US pricing for the same seniority, which is exactly why UK and EU companies hire here. You get the rate advantage without outsourcing roulette: I am one accountable developer with live projects you can inspect, working in your timezone."
+            "answer": "There is no single rate for a Poland-based developer. I quote in fixed stages once we know what you need, whether you are in Poland or abroad. Compare the work, who owns the site and what happens after launch rather than assuming a country sets the price."
           }
         ]
       }
@@ -1003,7 +1003,7 @@
       },
       "seo": {
         "title": "SaaS & Web App Development | MVP to Production | Max Mendes",
-        "metaDescription": "SaaS and custom web app development with React and Next.js. Production-ready MVPs from one senior developer. Poland-based, serving UK, US and EU founders.",
+        "metaDescription": "Custom SaaS and web app development for founders and small teams. Start with a focused MVP for accounts, dashboards, billing or internal workflows.",
         "keywords": [
           "saas development",
           "saas mvp development",
@@ -1019,7 +1019,7 @@
       },
       "schema": {
         "serviceType": "Software Development Service",
-        "description": "Production SaaS development for subscription platforms. Scalable architecture with authentication, payments, and multi-tenant data models.",
+        "description": "Development of custom web applications and SaaS MVPs with accounts, permissions, dashboards and integrations scoped to the first user workflow.",
         "areaServed": [
           "Poland",
           "United Kingdom",
@@ -1028,13 +1028,13 @@
         ]
       },
       "content": {
-        "subtitle": "Custom web applications and SaaS platforms: accounts, dashboards, payments, integrations. Software built around your process, shipped by one senior developer from MVP to production.",
+        "subtitle": "Custom web apps and SaaS MVPs for work that needs accounts, records, permissions or payments. Start with the one workflow your first users actually need.",
         "sections": [
           {
-            "title": "Website or web app: which one are you actually building",
+            "title": "Is it a website or a web app?",
             "paragraphs": [
-              "A website shows information: your offer, your contact details, your pricing. A web application does work: users log in, enter data, the system processes it, bills it, reports on it and enforces permissions. If your idea involves user accounts, a dashboard, recurring payments or business logic, you are building an application.",
-              "The distinction matters because it changes the architecture, the timeline and the budget. If what you need is a marketing site, see custom website development. This page is about software."
+              "A website helps people understand what you offer. A web app does work once someone arrives: a user signs in, submits a request, tracks its status or pays a bill. If people need to see different records or carry out different actions, access control is part of the product, not an optional extra.",
+              "That distinction changes the estimate and what we need to test. If people only need contact details, service pages and a form, a business website may be enough. If your team is updating the same spreadsheet by hand because customers need to track something, an app is worth discussing."
             ],
             "links": [
               {
@@ -1044,24 +1044,24 @@
             ]
           },
           {
-            "title": "How much does it cost to build a SaaS MVP",
+            "title": "What a SaaS MVP costs",
             "paragraphs": [
-              "Real ranges, not \"it depends\". An MVP with the core feature, authentication and a simple dashboard starts at $8,000-10,000 (approx. €7,400-9,300) with me. A standard MVP with payments, roles and an admin panel runs $10,000-25,000. Complex systems with heavy integrations go beyond that, and I say so before we start, not after. Agency-built MVPs are commonly quoted in six figures, which is exactly the overhead gap a senior solo developer removes.",
-              "What drives cost is specific: authentication and roles, payments (especially subscriptions), third-party integrations, and reporting dashboards. The winning strategy is almost always a tight MVP first, then building based on how real users behave instead of guesses."
+              "I usually scope a first version with one core feature, sign-in and a simple dashboard at around $8,000 to $10,000. An MVP with payments, multiple roles and admin tools is usually $10,000 to $25,000. Products with more integrations or demanding operational requirements can cost more; I quote those separately once the scope is clear.",
+              "The question I use to keep scope sensible: what must a real user be able to finish on day one? Payments, reporting and integrations are useful in the right product, but there’s little value in building all of them before you know which one blocks adoption."
             ]
           },
           {
             "title": "What I build",
             "paragraphs": [
-              "Complete systems: registration and login (including Google sign-in), roles and permissions, live dashboards, one-off and recurring payments through Stripe, email and push notifications, and API integrations with the tools you already run.",
-              "Everything is TypeScript with tests, on a boring-on-purpose stack: React and Next.js on the front, Node.js and PostgreSQL behind. These are the technologies the biggest web products run on, and they are standard enough that any future developer can take the project over. No lock-in to me."
+              "Projects can include sign-in, permissions, dashboards, Stripe payments, notifications and integrations with tools you already use. For example, a small operations app might let a customer submit a job, a dispatcher assign it and a technician update the status without everyone sharing one login or inbox.",
+              "I work with TypeScript, React, Next.js and PostgreSQL where they suit the job. The handover explains the main workflows, how to deploy, and where settings and accounts live. I aim to leave a system a future developer can work on, not a setup that only makes sense to me."
             ]
           },
           {
-            "title": "Proof: products I have shipped",
+            "title": "What you can inspect before hiring me",
             "paragraphs": [
-              "Fennaro: a dog-matching app I built solo, end to end. Accounts, geographic matching on PostGIS, chat, moderation, GDPR compliance and an installable PWA, live in production. FlowMate: a SaaS email platform where I learned production architecture the hard way: secure auth, async processing, AI integrations. BestEats: a food-ranking platform live in Portugal, where I ship code under senior code review.",
-              "I write about these builds publicly, including the mistakes. If you want to know how I think before hiring me, read the Fennaro story: it covers the decisions no portfolio screenshot shows."
+              "Fennaro is my dog-matching app. It grew beyond a set of screens into accounts, geographic matching and chat, all things that have to work together when people use the app. FlowMate is an email automation project; the public walkthrough shows the workflow without presenting a demo inbox as a customer’s data.",
+              "I write about the decisions and limitations because they matter more than a polished screenshot. The Fennaro piece is a useful starting point if you want to see how I choose what to build first and what to leave alone."
             ],
             "links": [
               {
@@ -1075,10 +1075,10 @@
             ]
           },
           {
-            "title": "How delivery works and how long it takes",
+            "title": "How the first version ships",
             "paragraphs": [
-              "We start from the problem, not the feature list: what the system must accomplish, who uses it, what is genuinely essential in version one. You get an MVP scope with a fixed quote, split into stages so you always know what you are paying for. A typical MVP ships in 4-8 weeks with weekly progress updates you can react to.",
-              "After launch you are not stranded: the code is documented, deployed on infrastructure you own, and monitored, so I know about errors before your users report them. We grow the product in stages based on real usage."
+              "First we describe the core workflow, who uses it and how we’ll know it works. I turn that into a scope and a staged quote. Four to eight weeks is a useful planning range for a focused MVP, not a promise for every brief. You can review progress as the core flow comes together.",
+              "At launch we check the agreed workflows, cover common error cases and document the handover. If people are using the product but not finishing the main task, that is the next problem to look at. It doesn’t automatically mean the app needs a bigger feature list."
             ]
           }
         ],
@@ -1086,67 +1086,67 @@
         "techStack": [
           {
             "title": "Frontend",
-            "description": "React 19, Next.js 15, TypeScript. Fast, SEO-friendly SaaS frontends with reliability as features grow"
+            "description": "React, Next.js and TypeScript for focused, maintainable product interfaces."
           },
           {
             "title": "Backend",
-            "description": "Node.js, PostgreSQL (Supabase, Prisma). Scalable, multi-tenant data models keeping customer data separate and secure"
+            "description": "PostgreSQL and a data model built around user access and business rules."
           },
           {
             "title": "Authentication",
-            "description": "Clerk or NextAuth for secure user management with social logins and OAuth"
+            "description": "Authentication and roles suited to who needs access."
           },
           {
             "title": "Payments",
-            "description": "Stripe subscriptions and webhooks. Automating the full billing lifecycle"
+            "description": "Stripe payment and subscription flows where they are needed."
           },
           {
             "title": "Real-time & Deployment",
-            "description": "WebSockets or SSE when required. Vercel with managed databases for predictable performance and scaling"
+            "description": "Hosting and deployment, with live updates only when the workflow calls for them."
           }
         ],
         "cta": {
-          "title": "Have a product in mind?",
-          "subtitle": "Describe the problem your product should solve. I reply within a day with an honest MVP scope, a price band and the questions that sharpen the idea.",
-          "button": "Describe your product"
+          "title": "Show me the workflow you want to replace",
+          "subtitle": "Tell me who does it now, what happens at each step and what needs to change. I’ll help define a first version you can put in front of real users.",
+          "button": "Discuss your app"
         },
         "faqTitle": "SaaS and web app questions, answered",
         "faq": [
           {
             "question": "How much does it cost to build a SaaS MVP?",
-            "answer": "With me: from $8,000-10,000 for a core-feature MVP with auth and a dashboard, $10,000-25,000 with payments and roles (roughly €7,400-23,000). Agency cost surveys put the median agency-built MVP around $120,000, which is the overhead you are not paying when you hire the developer directly."
+            "answer": "A core-feature MVP with sign-in and a small dashboard is usually $8,000 to $10,000. More roles, billing and admin tools typically bring it to $10,000 to $25,000. That is a planning range; I confirm an agreed scope and what counts as finished before work starts."
           },
           {
             "question": "How much does it cost to build a SaaS app?",
-            "answer": "A full production SaaS beyond MVP stage typically lands at $25,000+ depending on integrations, compliance and scale needs. I quote in stages, so you fund the MVP first, verify real demand, and only then invest in the full build. Nobody should pay full-product money on a guess."
+            "answer": "A broader production SaaS can start around $25,000 and go higher with integrations, reporting or support requirements. It often makes sense to buy in stages: launch one useful workflow, learn how people use it and quote the next stage from that evidence rather than guesswork."
           },
           {
             "question": "How long does it take to build a SaaS MVP?",
-            "answer": "A focused MVP ships in 4-8 weeks with me. Typical agency timelines run 8-16 weeks, and the difference is layers: no handoffs between designer, PM and developer. The biggest real-world delay is unclear requirements, which is why week one is scope work, not code."
+            "answer": "Plan roughly four to eight weeks for a focused build once the main flow is agreed. Allow more for dependent integrations and slow feedback. I’ll flag those dependencies up front and tell you which decisions need to happen before the estimate is useful."
           },
           {
             "question": "Should I hire a freelancer or an agency to build my SaaS MVP?",
-            "answer": "For MVPs and small-to-mid systems, a senior freelancer is usually the better deal: direct communication and no agency overhead. For very large systems a team makes sense, and I say that in the quote instead of overselling. Judge any developer by shipped products, not slide decks. Mine are [public](/en/projects)."
+            "answer": "A direct developer can work well for one clearly defined first version. A larger team can be the right choice when several specialist tracks must progress at the same time. Look at [public work](/en/projects), ask who will build your product and agree how handover works."
           },
           {
             "question": "What features does a SaaS MVP actually need?",
-            "answer": "The one core feature that proves your idea, plus login, a minimal dashboard and a way to pay you. That is usually it. Every extra feature before real users arrive is money spent on a guess. The point of an MVP is to make the next spending decision with evidence."
+            "answer": "It needs the smallest complete flow that proves someone can get value from it. That may mean login and a dashboard; billing can wait if it is not part of the test. Decide what you will measure before adding features that might not affect the answer."
           },
           {
             "question": "How much do freelance SaaS developers charge?",
-            "answer": "Marketplace listings (Upwork, Arc) show senior SaaS developers at $50-120 an hour, with Poland-based seniors at the lower half of that for equal skill. I price fixed per stage instead of hourly: you know the number before work starts, and scope creep is my risk to manage, not your invoice surprise."
+            "answer": "Headline day rates are hard to compare. For a useful comparison, give each developer the same flow, access roles and integrations, and ask what the price covers. I quote agreed stages rather than asking you to estimate how many hours the work should take."
           },
           {
             "question": "What is a realistic SaaS timeline for a non-technical founder?",
-            "answer": "Plan for 4-8 weeks of build after about a week of scope definition, then 2-4 weeks of real-user feedback before deciding the next stage. The classic founder mistake is skipping the feedback window and ordering more features immediately. The system I hand over is built to be extended, so waiting costs nothing."
+            "answer": "Allow time to agree the first workflow and get access to outside services as well as time to build. A small version is typically four to eight weeks of development. Leave room to observe actual users before committing to the second stage."
           },
           {
             "question": "What is the difference between an MVP and a full SaaS product?",
-            "answer": "An MVP proves that people want the core of your idea; a full product earns money at scale. The MVP has one polished core flow; the full product adds roles, billing edge cases, admin tooling and integrations. Funding them as separate stages protects you from building the second one for users who never arrive."
+            "answer": "An MVP proves one flow with real users; a mature SaaS also has to handle billing exceptions, support, administration and ongoing changes. We can make deliberate choices about what to prepare for and what to fund only when the early version has earned it."
           },
           {
             "question": "How much does web app development cost in Poland?",
-            "answer": "Complex custom web applications from Polish teams are quoted at roughly $25,000-100,000+ in 2026, still well under Western European agency pricing. As a solo senior developer I sit below team pricing for MVP-scale work: $8,000-25,000 covers most first versions, with the same stack and standards."
+            "answer": "There is no reliable country-wide estimate for a custom app. At my end, a focused MVP is usually in the $8,000 to $25,000 planning range, depending on roles and integrations. Give me the process you want to replace and I can say whether that range is relevant."
           }
         ]
       }
@@ -1161,7 +1161,7 @@
       },
       "seo": {
         "title": "E-Commerce Development - Custom Online Stores | Max Mendes",
-        "metaDescription": "Custom e-commerce development with React and Next.js. Fast, conversion-focused stores beyond template limits. Poland-based, serving UK, US and EU merchants.",
+        "metaDescription": "E-commerce development for growing businesses. Compare Shopify and custom storefronts, with practical checkout, catalogue and stock integration advice.",
         "keywords": [
           "ecommerce development",
           "custom online store",
@@ -1177,7 +1177,7 @@
       },
       "schema": {
         "serviceType": "E-Commerce Development Service",
-        "description": "Custom e-commerce development with React and Next.js. Fast, conversion-focused online stores with payment integration and inventory management.",
+        "description": "E-commerce development for platform-based and custom stores, including catalogues, checkout, payments and inventory integrations.",
         "areaServed": [
           "Poland",
           "United Kingdom",
@@ -1186,35 +1186,35 @@
         ]
       },
       "content": {
-        "subtitle": "Custom online stores built with React for speed and conversions. Designed around your catalog and business logic, with full control over every detail.",
+        "subtitle": "Online stores built around your catalogue, checkout and stock process. First decide what a platform can do well, and what actually needs custom work.",
         "sections": [
           {
-            "title": "When a template store stops being enough",
+            "title": "Start with what your store needs",
             "paragraphs": [
-              "Custom e-commerce development means your online store is built specifically for how your business operates. Standard platforms work well at the start, but many businesses outgrow them when pricing rules become complex, inventory logic is non-standard, or integrations are required.",
-              "A custom online store allows full control over performance, SEO, and business logic. With React and Next.js, product pages load faster and meet Core Web Vitals standards, factors that directly affect conversion rates and search visibility."
+              "If you sell a straightforward catalogue with standard shipping and payment options, a platform such as Shopify can get you trading sooner. If the main issue is a slow collection page or an awkward product option, there may be a much smaller improvement than replacing the store.",
+              "A custom build makes more sense when a rule is central to the business and the platform won’t handle it cleanly. Think customer-specific trade pricing, stock spread across warehouses or a product that needs several choices before the price can even be calculated."
             ]
           },
           {
-            "title": "Everything the store ships with",
+            "title": "From product page to fulfilment",
             "paragraphs": [
-              "I build e-commerce platforms that cover the entire sales flow. Projects can include a structured product catalog with inventory management, a streamlined shopping cart, and a checkout process tailored to your users.",
-              "Payment processing is integrated flexibly, supporting both international methods (Stripe) and Polish payment processors (Przelewy24, PayU). Order management features handle fulfillment status and customer communication. Customer accounts provide order history and saved details.",
-              "Advanced search and filtering help users find products quickly, while a custom admin dashboard allows you to manage products, orders, and inventory efficiently. Automated email notifications handle order confirmations and shipping updates without manual work."
+              "Start with how people actually buy: can they find the right size, see whether it is available and understand shipping before paying? I can organise the catalogue, variants and search around those questions and test the journey on a phone before launch.",
+              "Checkout and payments are chosen for the countries you serve and the way you fulfil orders. Options may include Stripe or a local provider such as Przelewy24 or PayU. The scope should cover mistakes and returns as well as successful payments.",
+              "Behind the counter, the store needs a dependable way to update stock, fulfil orders and confirm delivery. Depending on your setup that might mean a ready-made integration or custom work. I’ll spell out which system owns each record and what staff should do if a sync fails."
             ]
           },
           {
-            "title": "Is this you: signs you have outgrown your platform",
+            "title": "Signs your platform is getting in the way",
             "paragraphs": [
-              "You know this moment if you are in it: the pricing rules your sales team actually uses cannot be expressed in the platform admin. The ERP sync works \"mostly\". Checkout needs one step the template will not allow. Every workaround is another app subscription, and the store gets slower with each one.",
-              "That is the customer this service exists for: B2B wholesale with custom pricing and volume discounts, stores that need real integrations with accounting or inventory systems, configurable products with many variants, and international selling with multi-currency. If none of that describes you yet, a platform is still the right answer, and I will say so."
+              "Look for workarounds that repeat: someone adjusts prices by hand because a customer has a special deal, checks a second tool before promising stock, or copies orders into an accounting system at the end of the day. Those are better reasons to change than wanting a more modern stack.",
+              "The strongest case for custom is a need you can name and measure. How many orders need manual correction? How many apps does an invoice depend on? If upgrading one integration solves it, I’ll recommend that instead of a new storefront."
             ]
           },
           {
-            "title": "Why speed is a sales feature, not a tech score",
+            "title": "Performance customers can feel",
             "paragraphs": [
-              "Every extra second of load time measurably costs orders, and mobile shoppers are the least patient. A custom React storefront ships only the code it needs, so product pages stay fast even with a large catalog. Server-side rendering means Google indexes every product properly, and structured data makes listings eligible for price and rating snippets in search results.",
-              "This is the same production discipline I use on consumer platforms like BestEats, live in Portugal, where page speed and catalog UX decide whether people stay. The stack and standards carry over one-to-one to commerce."
+              "I check product browsing and checkout together. If filters stall or a product gallery takes over a phone screen, customers may never reach the step you’re measuring. I look at page weight, interactions and the checkout flow separately so the work addresses the right problem.",
+              "I also check that key product pages are crawlable and can use product structured data where eligible. That can help search engines understand the catalogue, not guarantee indexing or a richer listing. My project examples show the kind of interface and catalogue decisions behind the work."
             ],
             "links": [
               {
@@ -1224,10 +1224,10 @@
             ]
           },
           {
-            "title": "How much does a custom online store cost",
+            "title": "What a custom store costs",
             "paragraphs": [
-              "A custom store built from scratch starts around $8,000 (approx. €7,400) with me and scales with catalog complexity and integrations. Compare the running costs: platform stores pay subscription plus apps plus transaction fees forever, while a custom store pays only payment processing. For stores doing real volume, the custom build usually pays for itself within 2-3 years, and you own it outright.",
-              "The common trigger points for going custom: platform fees start to hurt, the checkout needs to work differently than the template allows, or you need integrations (inventory, ERP, custom pricing rules) the app store cannot deliver cleanly. If a platform still fits your stage, I will say so instead of selling you a build you do not need yet."
+              "A focused custom store starts around $8,000 and scales with catalogue size, stock systems, pricing rules and the way you sell. Price is only one part of the decision. Include hosting, payment fees, integrations and support alongside build cost, even if you own the finished code.",
+              "There is no point replacing Shopify just to stop seeing one subscription line if the custom version needs more ongoing work. Share the catalogue, the current tools and the recurring problems. We can compare improving the existing store, changing the platform or building a focused replacement."
             ]
           }
         ],
@@ -1255,43 +1255,43 @@
           }
         ],
         "cta": {
-          "title": "Tell me what you sell",
-          "subtitle": "Describe your catalog, your current platform and what it blocks you from doing. You get an honest platform-vs-custom assessment and a price band by the next working day.",
-          "button": "Price my store"
+          "title": "Show me the order that is hard to fulfil",
+          "subtitle": "Send your store, current tools and an example of the problem. I’ll help you compare staying on your platform with a custom build.",
+          "button": "Discuss your store"
         },
         "faqTitle": "Custom e-commerce questions, answered",
         "faq": [
           {
             "question": "How much does a custom e-commerce website cost?",
-            "answer": "From me: starting around $8,000, scaling with catalog size and integrations (agencies quote $25,000-150,000+ for comparable builds). Unlike platform stores there is no monthly platform fee, no app subscriptions and no platform transaction cut: you pay payment processing only, and you own the store."
+            "answer": "A focused custom build starts around $8,000. Catalogue size, fulfilment integrations and checkout rules change that number. Keep room for payment processing, hosting and maintenance; owning a storefront does not make the running costs disappear. I quote after seeing what the store has to do."
           },
           {
             "question": "Shopify or custom e-commerce: which is better?",
-            "answer": "Shopify is a fine start: fast to launch, predictable monthly cost. Custom wins when fees bite at scale, when the checkout must differ from the template, or when integrations get hairy. The 2-3 year total cost usually favors custom for stores with real volume. I will tell you honestly which side you are on."
+            "answer": "Shopify can be the better fit when normal catalogue and checkout options meet your needs. Custom is worth pricing when a rule or integration is essential and hard to support on the platform. Compare the whole cost of running both options before deciding."
           },
           {
             "question": "What is a good Shopify alternative for a custom store?",
-            "answer": "For merchants who have outgrown templates, the strongest alternative is a custom React storefront with a headless backend: full control of the buying flow, no platform fees, top speed scores. It is an investment rather than a subscription, which is exactly why it suits stores past the experiment stage."
+            "answer": "A headless storefront can change the shopping experience while keeping commerce or stock tools your team already uses. It adds integration work, so it only makes sense if that flexibility solves a concrete problem. You may not need to replace checkout or the back office."
           },
           {
             "question": "How much does headless e-commerce cost?",
-            "answer": "Published 2026 ranges run $20,000-150,000+ from agencies. A solo senior build starts well under that, from around $8,000 for a focused store, because you are not paying a team-sized margin. The price driver is integrations: inventory systems, ERP, custom pricing logic, multi-currency."
+            "answer": "It depends on what the storefront can reuse. A small store around one stock system is different from a multi-market catalogue with custom pricing. The planning price for a focused custom store starts around $8,000; I quote headless work after mapping these dependencies."
           },
           {
             "question": "Does page speed affect e-commerce conversion rates?",
-            "answer": "In e-commerce it is the difference between a sale and an abandoned cart: slow product pages bleed mobile buyers before they ever reach checkout. A custom React storefront stays fast because it carries no app bloat. For fixing speed on an existing store, see [technical SEO and performance](/en/services/seo-performance-optimization)."
+            "answer": "A fast store is easier to use, especially on a phone, but a speed score does not tell you why customers leave. Check how people find a product and complete payment too. See [technical SEO and performance](/en/services/seo-performance-optimization) if the first step is fixing an existing store."
           },
           {
             "question": "How much does it cost to hire an e-commerce developer in Poland?",
-            "answer": "Poland-based e-commerce builds are quoted at $10,000-50,000+ for full custom stores, well below UK and US agency pricing for equivalent work. You get senior-level engineering at Central European rates, in a European timezone, with direct communication instead of an account-manager relay."
+            "answer": "There is no fixed Polish rate for a custom store. Compare how quotes handle stock, taxes, shipping, payments and support, and make sure each includes the same checkout path. I’ll price the work that fits your catalogue rather than ask you to buy a standard package."
           },
           {
             "question": "What is the best e-commerce platform for a small business?",
-            "answer": "If you are validating a product idea, start on a platform: cheap, fast, disposable. Move to custom when the numbers prove the business: real order volume, painful fees, integration needs. The worst outcome is paying custom-build money before you know anyone wants the products."
+            "answer": "Start with urgent needs: how you receive stock, accept payments and ship an order. A platform is often enough for a simple catalogue. Revisit that decision after you have evidence of a blocker, not just because an app fee or a new design feels frustrating."
           },
           {
             "question": "Why do businesses outgrow Shopify or WooCommerce?",
-            "answer": "Three patterns repeat: pricing or checkout logic the template cannot express, apps and plugins stacking up in cost and slowing the store down, and integrations with inventory or ERP systems that never quite work. When two of the three appear, it is time to price a [custom build](/en/contact)."
+            "answer": "The clearest sign is repeat work a platform can’t express: unusual pricing, stock or fulfilment rules. More plugins alone are not a case for rebuilding. Bring an example of a troublesome order, and we can see whether to repair the integration or discuss a [custom build](/en/contact)."
           }
         ]
       }
@@ -1305,8 +1305,8 @@
         "pl": "/pl/uslugi/pozycjonowanie"
       },
       "seo": {
-        "title": "SEO & Performance Optimization - Faster Sites | Max Mendes",
-        "metaDescription": "Technical SEO and Core Web Vitals optimization for slow, poorly-ranking sites. Measurable speed and ranking gains from a senior developer based in Poland.",
+        "title": "Technical SEO & AI Search Audits | Max Mendes",
+        "metaDescription": "Technical SEO audits for crawl, indexing and Core Web Vitals. Get prioritised fixes and measured follow-up for traditional and Google AI Search.",
         "keywords": [
           "technical seo",
           "technical seo audit",
@@ -1317,11 +1317,11 @@
           "seo developer poland"
         ],
         "h1": "SEO & Performance Optimization",
-        "ogTitle": "SEO & Performance Optimization - Faster Sites | Max Mendes"
+        "ogTitle": "Technical SEO & AI Search Audits | Max Mendes"
       },
       "schema": {
         "serviceType": "SEO Service",
-        "description": "Performance optimization and SEO focused on real business results. Faster page speed improves rankings, conversions, and revenue through Core Web Vitals optimization.",
+        "description": "Technical SEO and website performance audits with prioritised repairs, before-and-after checks and Google AI Search reporting where available.",
         "areaServed": [
           "Poland",
           "United Kingdom",
@@ -1330,34 +1330,34 @@
         ]
       },
       "content": {
-        "subtitle": "Your site is slow, or invisible in Google, and you want it fixed in the code instead of managed in a monthly report. That is exactly what this service does.",
+        "subtitle": "A technical audit for slow sites, indexing problems and traffic drops. I show which pages to fix first and measure the result where the data supports it.",
         "sections": [
           {
-            "title": "Why performance and SEO matter for business",
+            "title": "Start with the problem, not the score",
             "paragraphs": [
-              "Website performance and SEO are directly tied to business outcomes. Slow websites lose users before they convert, while search engines rank faster, more reliable pages higher. Google's Core Web Vitals are official ranking factors, which means page speed and stability affect how visible your site is in search results.",
-              "Even small delays matter. Portent's research across 100+ million page views found sites loading in 1 second convert up to 3x better than sites loading in 5, and NitroPack measured 50% more visitors abandoning a 3-second page than a 2-second one. With mobile-first indexing, Google primarily evaluates the mobile version of your site, making mobile performance critical. The goal of optimization is not technical perfection for its own sake, but more qualified traffic, better user engagement, and higher conversion rates."
+              "If customers cannot find a service page or give up before your contact form loads, the problem might be technical. It might also be the wrong page for their intent, an unclear offer, or a form that doesn’t work. I separate these possibilities instead of assuming a faster site will solve everything.",
+              "For an existing site, I check a handful of pages that matter: places people enter, important services or products, and the page that handles the next step. A focused audit tells you whether a fix belongs in the code, the site structure or the page itself."
             ]
           },
           {
-            "title": "The speed work: what actually gets faster",
+            "title": "Know what’s actually slow",
             "paragraphs": [
-              "I focus on measurable improvements to how fast and stable your website feels to real users. This includes improving Core Web Vitals metrics such as LCP (Largest Contentful Paint), FID/INP (interaction responsiveness), and CLS (layout stability).",
-              "Page speed is optimized through image compression, modern formats, lazy loading, and reducing unnecessary JavaScript. Code splitting and asset optimization ensure users load only what they need. Caching strategies and CDN usage reduce server response times, while database queries are reviewed to eliminate bottlenecks. Each project includes before-and-after measurements using tools like Lighthouse and real-user metrics, so improvements are clear and verifiable."
+              "Core Web Vitals look at different experiences: LCP measures when the main content appears, INP measures response to interactions, and CLS measures unexpected movement. A heavy hero image, a sticky menu that responds slowly, and text that jumps as fonts load call for different fixes.",
+              "I use real-user data where there is enough of it and lab tests to isolate likely causes. Before-and-after checks use the same test conditions where practical. The goal is a better experience on real pages, not an impressive score for a URL that few customers use."
             ]
           },
           {
-            "title": "The Google work: crawling, indexing, structured data",
+            "title": "Traditional Search and AI Search use the same foundations",
             "paragraphs": [
-              "SEO optimization starts with a technical audit to identify crawlability and indexing issues that limit visibility. I address problems such as broken internal links, duplicate content signals, incorrect redirects, and poor URL structures.",
-              "Structured data (Schema.org) is implemented to improve eligibility for rich results and enhanced listings. Meta titles and descriptions are optimized for clarity, relevance, and click-through rate, not keyword stuffing. Server-side rendering and correct handling of JavaScript ensure search engines can fully index your content. The result is a technically sound foundation that supports long-term SEO growth."
+              "I check whether important pages are reachable through internal links, correctly canonicalised, and readable when Google renders them. Search Console URL Inspection is better evidence for a particular URL than the result of a site: query. Structured data should match what visitors can actually see.",
+              "Google’s AI Overviews and AI Mode build on those Search fundamentals. There is no special AI schema to buy. Focus on useful, source-backed answers, original examples and clear links to relevant pages. Eligibility does not guarantee inclusion, citations or higher rankings."
             ]
           },
           {
-            "title": "Is this your website?",
+            "title": "What the AI Search report can tell you",
             "paragraphs": [
-              "The pattern I see most: the site looks fine, the content is decent, and it still gets no Google traffic. Sometimes it loads in five seconds on a phone. Sometimes half the pages were never indexed and nobody noticed. Sometimes a redesign quietly broke redirects a year ago and rankings never recovered. If any of that sounds familiar, this is the service that finds out which one is happening to you, with evidence.",
-              "You are looking at my proof right now: this portfolio runs the same stack and the same techniques, loads in well under a second on a normal connection, and every fix I sell is one I use on my own pages first."
+              "Where available, Search Console’s Generative AI performance report shows impressions, clicks and click-through rate (CTR) for Google Search features such as AI Overviews and AI Mode. Compare the same periods and relevant URLs. Keep the report distinct from regular Search reporting and don’t add the two totals together.",
+              "If impressions rise but clicks stay flat, look for the specific pages and markets behind the change before editing anything. Visibility is not the same as a visit, and a click does not tell you whether a lead resulted. I assess enquiries or sales separately if you have that data."
             ],
             "links": [
               {
@@ -1367,18 +1367,18 @@
             ]
           },
           {
-            "title": "Audit first, fixes second, numbers to prove it",
+            "title": "Audit, fix and check the result",
             "paragraphs": [
-              "The process is deliberately boring: a full technical audit of performance and indexing, a prioritized fix list, implementation, and before-and-after validation in the same tools Google uses (Search Console, PageSpeed). No agency layers, no reselling: the person who audits your site is the person who fixes the code.",
-              "Fair warning on expectations: rankings move over weeks, not days, and anyone promising page one in seven days is not telling the truth. What I can show quickly is the technical delta: speed scores, indexing status, structured data validity."
+              "I start with a baseline and a list of issues sorted by impact, confidence and effort. The audit shows the URLs affected and what I would check after each fix. That gives you something another developer can use, even if you choose not to have me do the work.",
+              "If I implement changes, we agree what success looks like before touching the site: for example, a corrected redirect, a faster mobile page or a URL that is eligible for indexing. I can verify the fix and monitor the outcome, not promise that Google will rank a page or send enquiries."
             ],
             "links": []
           },
           {
             "title": "What a technical SEO audit costs",
             "paragraphs": [
-              "A technical audit with a prioritized fix list starts at $600 (approx. €550) depending on site size. You get a document a business owner can read: what is broken, what it costs you, what to fix first. The audit stands alone, so you can implement it with any developer, not just me.",
-              "Implementation is quoted after the audit, because the audit is what reveals the scope. A typical audit-plus-key-fixes package lands between $1,500 and $4,000. One-time work, not a retainer: I do not sell monthly SEO subscriptions, link building or sponsored posts, and if your site mainly needs content rather than code, the audit says so plainly."
+              "An audit starts at $600, depending on site size and how many templates, languages or previous releases we need to inspect. You get a prioritised fix list with examples and reasoning. You can implement it yourself, with your team or with me.",
+              "I quote implementation after the audit identifies the scope. A typical audit plus key fixes is $1,500 to $4,000. This is one-off technical work, not a requirement to buy a retainer, sponsored articles or link building. If the biggest issue is content rather than code, I’ll say so."
             ]
           }
         ],
@@ -1386,94 +1386,94 @@
         "techStack": [
           {
             "title": "Performance",
-            "description": "Core Web Vitals, page speed, and stability using modern frontend practices with React, Next.js, and TypeScript."
+            "description": "LCP, INP and CLS, using field data where available and lab tests to diagnose."
           },
           {
             "title": "Technical SEO",
-            "description": "Crawlability, structured data, and rendering for search engines. Ensuring Google can index your content correctly."
+            "description": "Crawlability, canonicals, indexing, internal linking and structured data where eligible."
           },
           {
             "title": "Image Optimization",
-            "description": "Compression, modern formats (WebP, AVIF), and lazy loading to reduce page weight without quality loss."
+            "description": "Image format, compression, size and loading order, based on the page."
           },
           {
             "title": "Caching & CDN",
-            "description": "Browser caching, server-side caching, and CDN delivery to reduce load times globally."
+            "description": "Caching and asset delivery changes that address a measured bottleneck."
           },
           {
             "title": "Measurement",
-            "description": "Lighthouse, PageSpeed Insights, and real-user monitoring. Every change is validated with metrics."
+            "description": "Search Console, PageSpeed Insights and real-user data where available."
           }
         ],
         "cta": {
-          "title": "Send me your website address",
-          "subtitle": "Tell me what worries you: no enquiries, a traffic drop, slow loading. You get an initial technical read and an audit quote by the next working day, no commitment.",
-          "button": "Get an initial assessment"
+          "title": "Send one page you’re worried about",
+          "subtitle": "Share the URL and tell me what you’re seeing: slow mobile pages, an indexing issue or traffic that changed unexpectedly. We’ll start there.",
+          "button": "Discuss a technical audit"
         },
         "faqTitle": "Technical SEO questions, answered",
         "faq": [
           {
             "question": "How much does a technical SEO audit cost?",
-            "answer": "From me: from $600, scaling with site size, delivered as a prioritized fix list you can implement with anyone. Market pricing runs from a few hundred dollars for automated scans to $30,000 for enterprise audits. Mine is manual, code-level, and readable by a business owner, not just a developer."
+            "answer": "A technical audit starts at $600, with the scope depending on how much of the site we need to inspect. You receive a problem list with affected URLs, evidence, priorities and ways to verify fixes. You can hand that to any developer."
           },
           {
             "question": "How much does an SEO audit cost from a freelancer?",
-            "answer": "Published freelancer pricing runs $300-2,500 per audit or $50-150 hourly. I price fixed from $600 so the number is known upfront. The thing to check is what you get: a screenshot of an automated tool is not an audit. You should receive specific, prioritized fixes with the reasoning behind each."
+            "answer": "Ask what the audit actually includes. A useful one explains why an issue matters, how to reproduce it and which fix is worth doing first. I quote fixed scope upfront, from $600, rather than selling a tool export as a diagnosis."
           },
           {
             "question": "Why is my website not ranking on Google?",
-            "answer": "The usual technical suspects: slow loading (especially mobile), pages Google cannot properly read, duplicate content competing with itself, and indexing errors. Quick self-check: search \"site:yourdomain.com\". If key pages are missing, Google has not indexed them, and that is a code problem no content plan will fix."
+            "answer": "Start with the exact page you expect to rank. Check URL Inspection in Search Console, then look at whether people can reach the page, whether it loads and whether it answers the right question. A page may be indexed without ranking. No result from a site: query is not proof that the page is absent from the index."
           },
           {
             "question": "How much does Core Web Vitals optimization cost?",
-            "answer": "Agency service pages quote $5,000-50,000+. Realistic solo pricing for most business sites: the $1,500-4,000 audit-plus-fixes range, because the wins are usually concentrated in images, fonts, JavaScript weight and loading order. You see before-and-after numbers from the same tools Google uses."
+            "answer": "The $1,500 to $4,000 audit-and-fixes range is a starting point for many business sites, not a quote for a site I haven’t inspected. A large image fix and a rewrite of a shared interactive component are different jobs. I’ll explain which issue is holding the experience back."
           },
           {
             "question": "How often should I get an SEO audit?",
-            "answer": "Most practitioners advise every 3-6 months for active sites, and always after a redesign, migration or platform change, which is where technical SEO usually breaks. If nothing changed on the site and traffic is stable, an annual check is honest advice, and cheaper than a subscription."
+            "answer": "Run a targeted check after a redesign, migration, unusual traffic drop or change to shared page templates. Stable sites may need fewer deep audits. The more useful habit is to watch important pages and investigate when measured behaviour changes."
           },
           {
-            "question": "Does page speed really affect conversion rate?",
-            "answer": "Yes, measurably: [Portent's research](https://www.portent.com/blog/analytics/research-site-speed-hurting-everyones-revenue.htm) found sites loading in 1 second convert up to 3x better than sites loading in 5, and [NitroPack's data](https://nitropack.io/blog/post/how-page-speed-affects-conversion) shows 50% more visitors abandoning a 3-second page than a 2-second one, with mobile hit hardest. Speed also feeds Core Web Vitals, which Google uses in ranking. Faster site, better positions, and more of the visitors you already earn actually converting."
+            "question": "Does page speed affect conversions?",
+            "answer": "Speed can matter when a page loads so slowly that people leave, but it does not explain every lost sale. Compare a key page before and after the change, then look separately at completed actions such as form submissions or orders. I don’t promise a conversion lift."
           },
           {
             "question": "What is included in a technical SEO audit?",
-            "answer": "Indexing status per page (and why anything is excluded), crawl and canonical issues, Core Web Vitals with the specific causes, structured data validation, hreflang for multilingual sites, and redirect health. Each finding comes prioritized by impact, so you fix what moves rankings first instead of everything at once."
+            "answer": "The audit covers crawl and indexability, important redirects and canonicals, page experience, structured data and language links where applicable. When the property has usable AI Search data, I can include a separate report on which pages gain visibility and clicks. Each finding comes with a recommended next step."
           },
           {
-            "question": "Can a slow website hurt my Google rankings?",
-            "answer": "Yes. Core Web Vitals are an official ranking signal, and speed affects rankings indirectly too: slow pages get abandoned, and Google reads that behavior. The bigger cost is usually commercial, since visitors leave before the page finishes loading. Fixing speed pays twice: rankings and conversions."
+            "question": "Does Google’s AI Search need special SEO or schema?",
+            "answer": "No separate markup is required for Google’s AI Overviews or AI Mode. [Google’s AI Search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) still starts with standard SEO and useful original content. [Search Console’s AI reporting](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) can measure impressions, clicks and CTR where available, not guarantee inclusion or identify which clicks became leads."
           }
         ]
       }
     },
     "ai-integration": {
       "id": "ai-integration",
-      "label": "AI Integration & Automation",
+      "label": "AI Agents & Workflow Automation",
       "href": "/en/services/ai-integration",
       "hrefLang": {
         "en": "/en/services/ai-integration",
         "pl": "/pl/uslugi/integracja-ai"
       },
       "seo": {
-        "title": "AI Integration - Intelligent Features | Max Mendes",
-        "metaDescription": "Practical AI integration for existing products: chatbots, automation, OpenAI and Claude features. No hype. Poland-based, serving UK, US and EU clients.",
+        "title": "AI Agents & Workflow Automation | Max Mendes",
+        "metaDescription": "Build AI agents and automated workflows around one real task. Compare hosted and local AI, keep people in control, and test quality before launch.",
         "keywords": [
-          "ai integration",
-          "ai chatbot development",
-          "openai integration",
+          "ai agent development",
+          "ai workflow automation",
+          "local ai for business",
           "custom ai chatbot",
           "ai automation for business",
-          "claude api integration",
+          "private ai deployment",
           "ai integration for small business",
           "ai developer poland"
         ],
-        "h1": "AI Integration",
-        "ogTitle": "AI Integration - Intelligent Features | Max Mendes"
+        "h1": "AI Agents & Workflow Automation",
+        "ogTitle": "AI Agents & Workflow Automation | Max Mendes"
       },
       "schema": {
-        "serviceType": "AI Integration Service",
-        "description": "AI-powered features for web applications including chatbots, content generation, and workflow automation using OpenAI and Anthropic APIs.",
+        "serviceType": "AI Agent Development and Workflow Automation",
+        "description": "Supervised AI agents, workflow automation and hosted or local model pilots for small teams.",
         "areaServed": [
           "Poland",
           "United Kingdom",
@@ -1482,25 +1482,25 @@
         ]
       },
       "content": {
-        "subtitle": "Practical AI for products and processes you already run. If a feature cannot pay for itself, I tell you before you spend anything.",
+        "subtitle": "I build AI agents and workflows around a job you can describe and check. Start with one task, such as assigning enquiries or searching internal notes, and test whether it saves your team time.",
         "sections": [
           {
-            "title": "What AI can actually do for you (and what it cannot)",
+            "title": "When to use an agent or a fixed workflow",
             "paragraphs": [
-              "AI integration means adding focused, intelligent features to products you already run, not rebuilding everything or chasing trends. In practice, AI can help automate repetitive work, classify and route information, improve search relevance, generate summaries, or assist users with clearer responses. The difference between useful AI and \"AI for AI's sake\" is intent: each feature starts with a specific problem. The goal is to reduce manual effort, improve user experience, or unlock a capability that wasn't feasible before. This is not about replacing teams or promising perfect accuracy. It is about practical gains where machine learning genuinely adds value."
+              "Use a fixed workflow when the steps are predictable. A new enquiry can be tagged, checked for missing details and placed in the right queue. Use an agent when the next step depends on what it finds, such as checking an approved knowledge base before drafting an answer. I define which tools it can use and what needs approval. In the first pilot, it can suggest a response but it cannot send one without a person signing off."
             ]
           },
           {
-            "title": "The features I build most often",
+            "title": "What the first workflow can handle",
             "paragraphs": [
-              "Projects can include text classification and categorization, content generation and summarization, and intelligent search with semantic matching. Other frequent needs are recommendations and personalization, image recognition and processing, and natural language processing for user input. Automated responses and chatbots are used when appropriate, typically as assistance, not full automation. Data analysis and pattern recognition can surface trends or anomalies that are hard to detect with rules alone. Each feature is scoped to a clear outcome, measured against real usage, and designed to fail safely."
+              "A pilot starts with examples of real work, not a feature list. For an enquiry workflow, we test an ordinary request, one with missing information and one that should go straight to a person. The system can read the relevant inputs, suggest a category and show what it used. It should stop when evidence is missing. Where simple rules work, I use those for the predictable steps so the model only handles the part that needs judgement."
             ]
           },
           {
-            "title": "Technical implementation and providers",
+            "title": "Hosted, local or a mix of both",
             "paragraphs": [
-              "I integrate with established AI providers such as OpenAI, Anthropic, and Google, as well as selected open-source models when appropriate. Work includes API integration, prompt design for consistent outputs, and cost management so usage stays predictable. Error handling and fallbacks are essential. AI is probabilistic and needs guardrails. Data privacy, security, and performance are considered from the start, including caching and asynchronous processing.",
-              "In FlowMate, the SaaS platform I built end to end, I implemented AI integrations for email classification and smart response suggestions that had to handle the real-world messiness of actual inboxes. I also ship AI features in MarkMind, a bookmark manager with 700+ active users."
+              "A hosted API can be a sensible first choice when a team needs a stronger model without running hardware. For work that needs to stay on your machine or network, I can test a local model for a narrower task, such as sorting internal documents. We compare quality, speed, hardware needs and upkeep on the same examples before choosing.",
+              "Local processing can keep prompts on your equipment, but connected search, third-party tools and logs need their own checks. I write down what the agent can reach, what leaves the machine and when it must ask a person. A hybrid setup can keep a sensitive step local and use an API for a separately approved step."
             ],
             "links": [
               {
@@ -1510,10 +1510,10 @@
             ]
           },
           {
-            "title": "Is this you: where AI earns its keep",
+            "title": "Good problems to bring me",
             "paragraphs": [
-              "The businesses that get real returns from AI share a symptom: somebody spends hours doing formulaic text work. Answering the same customer questions. Copying data out of documents into a system. Sorting and routing enquiries. Tagging and summarizing content. If a task is repetitive and lives in text, it is a candidate, and we can usually measure the saved hours within weeks of a pilot.",
-              "Support teams that want AI drafting answers without replacing humans, product catalogs that need real search, and content operations drowning in categorization are the typical wins. Implemented narrowly, with clear limits, and measured."
+              "A good starting point is a job that repeats, has enough examples to test and has a person who can tell whether the result is right. Sorting enquiries, pulling common fields from documents and navigating internal notes can all fit. The job should be small enough to test without giving the model access to everything.",
+              "A poor fit is a request to automate decisions you can’t explain or to send messages, approve payments or change customer records without someone accountable. Start with suggestions or low-risk actions. If the useful part is really an integration or fixed rule, we’ll choose that first."
             ],
             "links": [
               {
@@ -1523,80 +1523,80 @@
             ]
           },
           {
-            "title": "Start narrow, measure, then scale",
+            "title": "Measure the pilot before expanding it",
             "paragraphs": [
-              "I start with a narrow use case, not \"add AI everywhere.\" A small proof of concept validates whether AI actually improves the workflow. Implementation is gradual, with fallbacks when results are uncertain. Costs are tracked early. AI API calls scale with usage. If a rule-based solution is better, I recommend it. The key question is always the same: will this intelligent feature materially improve the product?"
+              "Before we build, pick a baseline: how long the job takes, how often someone corrects it, or how often a request is sent to the wrong place. Run the pilot with examples your team can judge. Compare the time saved with correction and review time, track usage costs, and decide in advance what to do when the model is unsure. If the result is not good enough, keep the old process and stop there."
             ]
           },
           {
-            "title": "What AI integration costs",
+            "title": "What an AI integration costs",
             "paragraphs": [
-              "A focused integration, such as a chatbot answering from your actual documents or automating one process, starts at $3,000 (approx. €2,800). Deeper integrations wired into your existing systems, with an admin panel and answer-quality controls, typically run $8,000-20,000. You get a staged quote after one conversation about the process you want to improve.",
-              "On top of the build there is API usage, paid directly to the provider (OpenAI or Anthropic): for typical small-business volume that is $20-200 a month. I show these numbers before we start and set spending limits in the code, so the bill cannot surprise you."
+              "A focused integration for a single workflow starts around $3,000. A more involved build that connects several systems, adds admin controls or requires a formal quality review is usually $8,000 to $20,000. The quote sets out what the pilot will test before you commit to the wider project.",
+              "Provider usage is separate from build cost and depends on model choice and volume. I can estimate that with a sample workload and design usage limits, but pricing and traffic can change. If the ongoing cost is central to the decision, measure it during the pilot."
             ]
           }
         ],
         "techStackTitle": "Technical Stack",
         "techStack": [
           {
-            "title": "AI Providers",
-            "description": "Integration with GPT (OpenAI), Claude (Anthropic), and custom models when justified."
+            "title": "Hosted and local models",
+            "description": "Compare model quality, hardware, response time and usage cost on the same tasks before picking a setup."
           },
           {
             "title": "Backend Logic",
-            "description": "Asynchronous processing with queues and caching to control latency and cost."
+            "description": "Queues and retries when the workflow needs asynchronous processing."
           },
           {
             "title": "Error Handling",
-            "description": "Robust fallbacks when AI services are unavailable. AI is probabilistic and needs guardrails."
+            "description": "Uncertainty handling, human review and a way to continue without AI."
           },
           {
             "title": "Frontend",
-            "description": "React components present AI-powered features smoothly and transparently."
+            "description": "Interfaces that distinguish suggestions from completed actions."
           },
           {
             "title": "Monitoring",
-            "description": "Track usage, success rates, and spend. Important because AI API costs grow with adoption."
+            "description": "Quality, turnaround time and provider usage compared with the baseline."
           }
         ],
         "cta": {
-          "title": "Describe the process that wastes your time",
-          "subtitle": "Tell me what your team does repetitively. You get a straight answer by the next working day: whether AI fits, what a pilot costs, and what it should save you.",
-          "button": "Get an honest AI assessment"
+          "title": "Describe one task your team repeats",
+          "subtitle": "Tell me what comes in, what someone does with it and who checks the result. I’ll help work out whether a small pilot or a simpler fix makes sense.",
+          "button": "Discuss an AI pilot"
         },
         "faqTitle": "AI integration questions, answered",
         "faq": [
           {
             "question": "How much does it cost to add an AI chatbot to a website?",
-            "answer": "Subscription chatbot tools run $5-500 a month and answer generically. A custom chatbot that answers from your documents and admits what it does not know starts at $3,000 with me, plus API usage (typically $20-200 monthly at small-business volume, with hard spending limits built in)."
+            "answer": "A focused custom pilot for one workflow starts around $3,000, plus provider usage. A support bot that searches approved documents needs different safeguards from a reply-drafting tool. Give me examples of real requests and we can agree what the pilot should be able to handle."
           },
           {
             "question": "Is AI integration worth it for a small business?",
-            "answer": "Worth it where the numbers work: repetitive customer questions, manual data entry, documents waiting to be processed. Not worth it for the sake of being modern. That is why the first conversation is free: sometimes the honest answer is that AI does not fit your case yet, and you will hear it."
+            "answer": "It can be when a repeatable task takes someone time and there is a clear way to check the output. If a form or a few reliable rules solve the problem, start there. The goal of a pilot is to learn whether there is a reason to do more."
           },
           {
             "question": "How much does OpenAI API integration cost for a business?",
-            "answer": "Two costs: the build (from $3,000 for a focused integration) and usage paid to OpenAI. Real example scale: a support bot answering about 10,000 queries a month costs roughly $150 monthly in API fees on a current model. I set usage caps in code so costs stay predictable."
+            "answer": "There is the build price and the cost of using the service. A focused build starts around $3,000; usage depends on how many requests are made, the model and how much information each request needs. I estimate it with your actual workflow, not a fixed fee per customer."
           },
           {
-            "question": "Should I use ChatGPT or Claude for my business?",
-            "answer": "It depends on the job: both have commercial APIs suitable for business integrations, with comparable data protections. I build provider-agnostic, pick the model per task on quality and cost, and can switch later without rebuilding, so you are choosing an architecture, not marrying a vendor."
+            "question": "Can an AI agent run locally without a hosted model?",
+            "answer": "Yes, if the model fits the hardware and the job. A local agent can classify files or work against an approved document set without calling a hosted model. We test the full workflow first: search, integrations or logging may still connect outside your machine if enabled."
           },
           {
             "question": "Custom AI chatbot or an off-the-shelf tool: which is better?",
-            "answer": "Off-the-shelf is fine for generic FAQs and costs a subscription. Custom wins when the bot must know your actual products, policies and documents, integrate with your systems, and refuse to invent answers. The build costs more upfront and stops paying rent forever, which flips the math over time."
+            "answer": "Start with an off-the-shelf tool if it supports the workflow and data rules you need. Custom becomes useful when you need specific approval steps, a connection to your own tools, or more control over what information it can use. Compare running costs as well as build costs."
           },
           {
             "question": "What can AI actually automate for a small business?",
-            "answer": "The repetitive text work: answering the same customer questions, categorizing and summarizing email, pulling data out of documents and invoices, writing product descriptions, searching internal knowledge. The tell: if an employee does something formulaic for hours, it is a good automation candidate."
+            "answer": "AI can assist with repeated text work such as classifying enquiries, suggesting replies or finding relevant information in approved documents. Human review matters when a mistake could affect a customer. If rules give you the right answer reliably, there is no need to use a model."
           },
           {
             "question": "Is it safe to give an AI chatbot access to my business data?",
-            "answer": "Done properly, yes. Commercial APIs from OpenAI and Anthropic state in their business terms that API data is not used for training. I add data minimization (the model sees only what it needs), logging of what was sent, and GDPR-conscious architecture. The consumer ChatGPT app is a different, riskier thing."
+            "answer": "That depends on the data, provider agreement and access design. I start by reducing what the system can see, defining who can review output and agreeing retention and fallback rules. A chatbot won’t get access to more sources just because it would be convenient."
           },
           {
             "question": "How much does a custom AI chatbot cost compared to a subscription tool?",
-            "answer": "A subscription tool: $5-500 monthly, forever, answering generically. A custom build: from $3,000 once, plus modest API usage, answering from your actual business knowledge. If the bot matters to revenue or support load, custom usually wins within the first year, and you own it."
+            "answer": "A subscription can be cheaper to start and easier to trial. A custom build adds upfront cost and may still have ongoing provider and maintenance fees. Compare the options on the same requests, review time and required integrations before deciding; custom does not automatically pay for itself."
           }
         ]
       }
@@ -1610,8 +1610,8 @@
         "pl": "/pl/uslugi"
       },
       "seo": {
-        "title": "Web Development Services | React & SaaS | Max Mendes",
-        "metaDescription": "Web development services for UK, US and EU businesses: custom websites, SaaS platforms, e-commerce, technical SEO and AI integration from one senior developer.",
+        "title": "Websites, Web Apps & Automation for Small Businesses | Max Mendes",
+        "metaDescription": "Custom websites, web apps, e-commerce, technical SEO and focused AI pilots. Choose a service and work directly with a developer based in Poland.",
         "keywords": [
           "web development services",
           "freelance web developer",
@@ -1622,12 +1622,12 @@
           "web development services poland",
           "freelance developer for hire"
         ],
-        "h1": "Web Development Services",
-        "ogTitle": "Web Development Services | React & SaaS | Max Mendes"
+        "h1": "Websites, apps and automation for small businesses",
+        "ogTitle": "Websites, Web Apps & Automation for Small Businesses | Max Mendes"
       },
       "schema": {
         "serviceType": "Web Development Services",
-        "description": "Professional web development services including custom websites, e-commerce stores, SaaS platforms, and web applications built with React, Next.js, and TypeScript.",
+        "description": "Direct website development, web applications, e-commerce, technical SEO and focused AI integration for small businesses.",
         "areaServed": [
           "Poland",
           "United Kingdom",

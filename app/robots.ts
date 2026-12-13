@@ -51,7 +51,9 @@ export default function robots(): MetadataRoute.Robots {
   const baseRules: MetadataRoute.Robots['rules'] = [
     {
       userAgent: '*',
-      allow: '/',
+      // Permit styles, scripts and optimized images needed to render public pages.
+      // More specific Allow paths take precedence over the parent Next.js rule.
+      allow: ['/', '/_next/static/', '/_next/image'],
       disallow: ['/api/', '/_next/', '/admin/', '/private/'],
     },
   ];

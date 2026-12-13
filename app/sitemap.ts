@@ -9,6 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // freshness signal is untrustworthy and suppresses recrawl. Bump this only
   // when the static pages' content actually changes.
   const lastModified = new Date('2026-07-21');
+  const servicesLastModified = new Date('2026-12-13');
 
   // Define pages with their localized paths and hreflang alternates
   const pages: Array<{
@@ -138,11 +139,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   pages.forEach((page) => {
     const xDefault = `${baseUrl}${page.xDefault ?? page.en}`;
+    const pageLastModified = /^\/en\/services(?:\/|$)/.test(page.en) ? servicesLastModified : lastModified;
 
     // English version
     sitemapEntries.push({
       url: `${baseUrl}${page.en}`,
-      lastModified,
+      lastModified: pageLastModified,
       changeFrequency: page.changeFrequency,
       priority: page.priority,
       alternates: {
@@ -157,7 +159,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Polish version
     sitemapEntries.push({
       url: `${baseUrl}${page.pl}`,
-      lastModified,
+      lastModified: pageLastModified,
       changeFrequency: page.changeFrequency,
       priority: page.priority,
       alternates: {
