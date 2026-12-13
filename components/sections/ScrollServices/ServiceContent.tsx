@@ -187,7 +187,7 @@ const ServiceContent: React.FC<ServiceContentProps> = ({
                 isSettled ? 'text-text-primary' : 'text-text-muted',
                 'transition-colors duration-500'
               )}>
-                {learnMoreText}
+                {learnMoreText}<span className="sr-only">: {service.title}</span>
               </span>
               <ArrowRight
                 className={cn(

@@ -15,6 +15,7 @@ import BlogFAQ from '@/components/sections/BlogFAQ';
 import { SupportedLocale, BlogPostMeta } from '@/types/i18n';
 import { Dictionary } from '@/types/i18n';
 import { BlogHeading } from '@/lib/blog';
+import { getRelatedService } from '@/lib/seo/related-service';
 import { useIsDesktop, usePrefersReducedMotion, useIsMobile } from '@/hooks/useMediaQuery';
 
 interface BlogPostLayoutProps {
@@ -46,6 +47,7 @@ const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({
   const blogBasePath = isPolish ? '/pl/artykuly' : '/en/blog';
   const contactPath = isPolish ? '/pl/kontakt' : '/en/contact';
   const servicesPath = isPolish ? '/pl/uslugi' : '/en/services';
+  const relatedService = getRelatedService(locale, meta.slug);
 
   const formatDate = (dateString: string): string => {
     const date = new Date(dateString);
@@ -142,6 +144,17 @@ const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({
                   <article className="prose-blog">
                     {children}
                   </article>
+
+                  {relatedService && (
+                    <aside className="mt-8 rounded-xl border border-border bg-surface px-4 py-4 text-sm leading-relaxed text-text-secondary sm:px-5">
+                      <p>
+                        {relatedService.lead}{' '}
+                        <Link className="font-medium text-text-primary underline underline-offset-4" href={relatedService.href}>
+                          {relatedService.label}
+                        </Link>.
+                      </p>
+                    </aside>
+                  )}
 
                   {/* FAQ accordion (matches portfolio FAQ style), driven by meta.faq */}
                   {meta.faq && meta.faq.length > 0 && (

@@ -20,10 +20,14 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   '/projects': '/en/projects',
   '/services': '/en/services',
   '/services/web-development': '/en/services/web-development',
-  '/services/web-design': '/en/services/web-design',
-  '/services/seo-optimization': '/en/services/seo',
-  '/services/seo': '/en/services/seo',
-  '/services/ecommerce': '/en/services/ecommerce',
+  '/services/web-design': '/en/services/web-development',
+  '/services/seo-optimization': '/en/services/seo-performance-optimization',
+  '/services/seo': '/en/services/seo-performance-optimization',
+  '/services/ecommerce': '/en/services/ecommerce-development',
+  '/en/services/web-design': '/en/services/web-development',
+  '/en/services/seo-optimization': '/en/services/seo-performance-optimization',
+  '/en/services/seo': '/en/services/seo-performance-optimization',
+  '/en/services/ecommerce': '/en/services/ecommerce-development',
   // Blog legacy redirects
   '/blog': '/en/blog',
   '/pl/blog': '/pl/artykuly',
@@ -71,8 +75,9 @@ export function middleware(request: NextRequest) {
 
   // Handle legacy redirects FIRST (301 for SEO)
   // This includes both root-level paths and locale-prefixed redirects
-  if (LEGACY_REDIRECTS[pathname]) {
-    const newUrl = new URL(LEGACY_REDIRECTS[pathname], request.url);
+  if (Object.hasOwn(LEGACY_REDIRECTS, pathname)) {
+    const newUrl = request.nextUrl.clone();
+    newUrl.pathname = LEGACY_REDIRECTS[pathname];
     return NextResponse.redirect(newUrl, 301);
   }
 
