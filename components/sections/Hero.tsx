@@ -79,7 +79,7 @@ const Hero: React.FC<HeroProps> = ({ dictionary, isReady = true, locale = 'en' }
 
   // Fallback values for backward compatibility
   const content = {
-    badge: dictionary?.badge ?? 'Frontend Development',
+    badge: dictionary?.badge ?? 'Web & AI Engineering',
     headline: dictionary?.headline ?? 'Freelance Developer for Hire',
     subheadline: dictionary?.subheadline ?? 'Websites. E-commerce. Web Apps. SaaS.',
     description: dictionary?.description ?? "I'm Max, a frontend developer based in Poland. I build websites, e-commerce stores, web apps, and SaaS products. I handle everything, from research and prototyping to deployment. UK and US clients welcome.",
